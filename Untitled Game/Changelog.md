@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-26 — Published Obsidian Vault to GitHub (`ElInsomnio/RPG_game`)
+
+### Added
+- Created `.gitignore` in the vault root (`Game/.gitignore`) excluding transient Obsidian workspace state (`.obsidian/workspace.json`, `.trash/`) and OS files.
+- Initialized Git repository on `main` and pushed the entire Obsidian vault (310 files, ~51.3 MB) to `https://github.com/ElInsomnio/RPG_game`.
+
+### Changed
+- Updated [[00 Start Here]] with the GitHub repository link.
+
+---
+
 ## 2026-12-25 — Exported & Verified 3D Weapons in Roblox Studio (`M13` Scythe & `G20` Archstaff)
 
 ### Added
