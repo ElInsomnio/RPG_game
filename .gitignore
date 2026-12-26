@@ -1,0 +1,9 @@
+# Obsidian workspace state (changes on every session)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

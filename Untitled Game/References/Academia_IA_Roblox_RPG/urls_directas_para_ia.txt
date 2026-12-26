@@ -1,0 +1,69 @@
+# ==============================================================================
+# ACADEMIA IA - ROBLOX RPG | LISTA DE 49 ENLACES DIRECTOS VERIFICADOS DE YOUTUBE
+# Listo para copiar y pegar en NotebookLM, Gemini o extractores de transcripcion
+# Nota: NotebookLM acepta URLs individuales (/watch?v=...). Para playlists,
+# abre la playlist en YouTube y carga los episodios clave que necesites.
+# ==============================================================================
+
+# --- 01. ARQUITECTURA RPG COMPLETA Y LUAU ---
+https://www.youtube.com/playlist?list=PLtMUa6NlF10eTKSVlNrTiPRqiR87f-V1j
+https://www.youtube.com/playlist?list=PLam4UCb4VtQALjuzaHmuC8CNuKv2Uz9oi
+https://www.youtube.com/playlist?list=PLA-sC7NcRycg2mK3_rBLSDHphIwpjEsaP
+https://www.youtube.com/playlist?list=PLQ1Qd31Hmi3W_CGDzYOp7enyHlOuO3MtC
+https://www.youtube.com/watch?v=UAdE8-AfuMo
+https://www.youtube.com/watch?v=evBhoqeYegQ
+https://www.youtube.com/playlist?list=PL3N2tL49qgVE1LuAX9_PdyBu8FRN24sQz
+
+# --- 02. SISTEMA DE COMBATE FLUIDO (M1, PARRY, HITBOXES, ESTADOS) ---
+https://www.youtube.com/watch?v=Aoc9HkGHu_8
+https://www.youtube.com/watch?v=gmz904QpfxU
+https://www.youtube.com/watch?v=CG_kfH4QJ7w
+https://www.youtube.com/playlist?list=PL4CHT4GnImNgLJiE5Z7WREYQGlJTKISjU
+https://www.youtube.com/playlist?list=PLam4UCb4VtQD4S166Y8hRA8L7BDoXWStt
+https://www.youtube.com/playlist?list=PL172DVXnGg6UkDeNSm65hphjnidt3zFe7
+https://www.youtube.com/watch?v=Ht6ZfibXpDs
+
+# --- 03. MODELADO 3D EN BLENDER PARA ROBLOX RPG ---
+https://www.youtube.com/watch?v=-XYryP_GU8o
+https://www.youtube.com/watch?v=PTWV67qUX2k
+https://www.youtube.com/playlist?list=PLcaQc6eQjXCxWXmn5jxE_GTOft9ZxChu1
+https://www.youtube.com/watch?v=kssTxoyd_C8
+https://www.youtube.com/watch?v=vq8S_0p_tZU
+https://www.youtube.com/watch?v=stPP7zdKya0
+https://www.youtube.com/watch?v=Efa7QSpIIjM
+
+# --- 04. UI UNICA Y ARTESANAL (NO GENERICA / NO ESTETICA IA) ---
+https://www.youtube.com/watch?v=4Bv45aPMGyI
+https://www.youtube.com/watch?v=e4vsgC41bYg
+https://www.youtube.com/watch?v=z16zs2v-FNI
+https://www.youtube.com/watch?v=_UfFmap5cow
+https://www.youtube.com/watch?v=R32QxeoBNKU
+https://www.youtube.com/watch?v=W-vzIohhWr4
+https://www.youtube.com/watch?v=2z4rebjBnQA
+
+# --- 05. VFX Y EFECTOS VISUALES (PARTICLES, FLIPBOOKS, BEAMS, BLENDER MESH) ---
+https://www.youtube.com/watch?v=RdUMXGgEWxA
+https://www.youtube.com/watch?v=RWLAFmj6bCk
+https://www.youtube.com/watch?v=exWx1kYy0P0
+https://www.youtube.com/watch?v=ziwM2R2njeA
+https://www.youtube.com/watch?v=Ro7cra2v6Yw
+https://www.youtube.com/playlist?list=PLPYM7koeAzDRqywqfs0Nu1jJ8nwFyMScB
+https://www.youtube.com/playlist?list=PLdAAXiohmg8y0tJE2v2tCKr4UvOlX2dES
+
+# --- 06. ANIMACIONES Y GAME FEEL (BLENDER, MOON ANIMATOR, HITSTOP) ---
+https://www.youtube.com/watch?v=eg6COxaPCyo
+https://www.youtube.com/watch?v=bzS9B3-iVH0
+https://www.youtube.com/watch?v=WZyvOpIiaYE
+https://www.youtube.com/watch?v=xkHILCmgbig
+https://www.youtube.com/playlist?list=PLtNxMlkj3jueioWviIhqJ507294cPCkgQ
+https://www.youtube.com/watch?v=tycbMSjDDLg
+https://www.youtube.com/watch?v=s4HKw7Hqqd0
+
+# --- 07. MUNDOS ESTILIZADOS, ILUMINACION Y OPTIMIZACION ---
+https://www.youtube.com/watch?v=-DoOf32pkPo
+https://www.youtube.com/watch?v=YG-IZoKAaQI
+https://www.youtube.com/watch?v=CippiATeZ54
+https://www.youtube.com/watch?v=UlvSrWHESwA
+https://www.youtube.com/watch?v=j2ZhZv_L38M
+https://www.youtube.com/watch?v=YWyJHwynM1M
+https://www.youtube.com/watch?v=VDO_amtWfDw

@@ -1,0 +1,243 @@
+{
+  "dataset_name": "Academia IA - Deep-Dive Sistema de Combate y Animaciones (Roblox Action RPG)",
+  "total_resources": 108,
+  "parts": [
+    {
+      "part": "combat",
+      "name": "Sistema de Combate Fluido Avanzado",
+      "total_items": 37,
+      "subcategories": [
+        {
+          "id": "1.1_fsm_input_buffer",
+          "name": "Arquitectura de Combate, Máquinas de Estado (FSM) e Input Buffering",
+          "items": [
+            { "title": "Roblox State Machines Explained (Clean Movement & Ability Systems)", "channel": "Soyer Nova", "url": "https://www.youtube.com/watch?v=OIirdh4C7L4", "type": "video", "length": "34:00", "ai_objectives": ["Luau FSM architecture", "State events and transitions", "Movement and ability integration"] },
+            { "title": "You NEED a State Manager in Your Roblox Game (Here's Why)", "channel": "ArTheDev", "url": "https://www.youtube.com/watch?v=WImDkrf3sAo", "type": "video", "length": "23:00", "ai_objectives": ["Centralized StateManager", "Replacing boolean spaghetti", "Scalable combat state handling"] },
+            { "title": "No crees tu sistema de combate sin ver esto antes", "channel": "ArTheDev", "url": "https://www.youtube.com/watch?v=Aoc9HkGHu_8", "type": "video", "length": "6:02", "ai_objectives": ["Combat responsiveness principles", "Client-server latency pitfalls"] },
+            { "title": "State Machines Can Make Your Roblox Game Better!", "channel": "qweekertom", "url": "https://www.youtube.com/watch?v=bFt5N1vpa6I", "type": "video", "length": "12:07", "ai_objectives": ["OOP Luau FSM class", "Weapon state debugging"] },
+            { "title": "Combat System Tutorial (Roblox Studio)", "channel": "Senko", "url": "https://www.youtube.com/playlist?list=PL4CHT4GnImNgLJiE5Z7WREYQGlJTKISjU", "type": "playlist", "length": "14 videos", "ai_objectives": ["Modular StateService + WeaponData + CollisionHandler", "Multi-weapon framework"] },
+            { "title": "Writing the Input Buffer - Indie GameDev - C++", "channel": "roundbeargames", "url": "https://www.youtube.com/watch?v=z2Q9fDylBtw", "type": "video", "length": "3:55", "ai_objectives": ["Input buffer queue pattern", "Executing queued attacks on first valid frame"] }
+          ]
+        },
+        {
+          "id": "1.2_parry_block_posture",
+          "name": "Parry, Perfect Block, Postura / Guard Break y Bloqueo",
+          "items": [
+            { "title": "How To Make A Blocking Combat System In Roblox Studio [FULL TUTORIAL]", "channel": "VuukStudios", "url": "https://www.youtube.com/watch?v=2werIyt9D4s", "type": "video", "length": "26:00", "ai_objectives": ["Full blocking workflow", "Flinch animations", "Blocked damage handling"] },
+            { "title": "How to Make a Parry System in Under 10 MINUTES - ROBLOX Studio", "channel": "Verity", "url": "https://www.youtube.com/watch?v=H3YLqg_s5dU", "type": "video", "length": "9:35", "ai_objectives": ["Parry timing window", "Server attack interception", "Parry audiovisual feedback"] },
+            { "title": "Deepwoken Combat Tutorial #5 - Parrying / Roblox Studio [TUTORIAL]", "channel": "Liam 🌈", "url": "https://www.youtube.com/watch?v=6cVfx2cwUJY", "type": "video", "length": "18:00", "ai_objectives": ["Deepwoken-style timed parry", "Server validation", "Attacker counter-stun"] },
+            { "title": "Combat Tutorial V2 #17 - Blocking 1 and Anims Preloader | Roblox Studio", "channel": "Liam 🌈", "url": "https://www.youtube.com/watch?v=keL679HlDwU", "type": "video", "length": "20:00", "ai_objectives": ["Animation preloading", "Server-authoritative blocking states"] },
+            { "title": "Combat Tutorial V2 #21 - Guard Breaking | Roblox Studio", "channel": "Liam 🌈", "url": "https://www.youtube.com/watch?v=lCy-4tc7Z_M", "type": "video", "length": "15:00", "ai_objectives": ["Posture threshold and Guard Break", "Heavy attack block shatter", "Punish stun window"] },
+            { "title": "Roblox How To Make A Combat System (REWORKED)", "channel": "SushiMaster", "url": "https://www.youtube.com/playlist?list=PLam4UCb4VtQD4S166Y8hRA8L7BDoXWStt", "type": "playlist", "length": "9 videos", "ai_objectives": ["M1 vs Blocking state conflict resolution", "Interrupt cleanup"] }
+          ]
+        },
+        {
+          "id": "1.3_dash_stun_knockback_ragdoll",
+          "name": "Dash Direccional, Dodge, i-Frames, Stun, Knockback y Ragdoll",
+          "items": [
+            { "title": "How To Make DASHES Like A PRO | Roblox Studio", "channel": "Ludius", "url": "https://www.youtube.com/watch?v=MAEXJh5SCRM", "type": "video", "length": "8:49", "ai_objectives": ["Smooth directional dash physics", "LinearVelocity control", "Dash animation sync"] },
+            { "title": "Roblox Advanced Dash System [2024!!]", "channel": "SxS Scripting", "url": "https://www.youtube.com/watch?v=84233rrWZcw", "type": "video", "length": "6:11", "ai_objectives": ["Camera-relative 4-way dash", "Cooldown management"] },
+            { "title": "Battlegrounds Combat System Tutorial (Part2) [Ragdoll, Stun, Knockback, etc...]", "channel": "The Tomato", "url": "https://www.youtube.com/watch?v=5owm3Ok1zgc", "type": "video", "length": "12:48", "ai_objectives": ["Stun states", "Directional knockback", "Finisher ragdoll trigger"] },
+            { "title": "How to Make Ragdoll Knockback in Roblox | Roblox Tutorial", "channel": "MajesticDev", "url": "https://www.youtube.com/watch?v=RnXKmpmEJ3s", "type": "video", "length": "5:39", "ai_objectives": ["Combined ragdoll and knockback impulse"] },
+            { "title": "Roblox Approved Ragdoll System ! (Roblox Studio Tutorial)", "channel": "Albert_Dev", "url": "https://www.youtube.com/watch?v=C7wsyVQ-v4Q", "type": "video", "length": "4:53", "ai_objectives": ["Glitch-free BallSocketConstraint ragdoll", "Preventing character flinging"] }
+          ]
+        },
+        {
+          "id": "1.4_hitboxes_lag_compensation",
+          "name": "Hitboxes Modernas (Spatial Query / Shapecast) y Lag Compensation",
+          "items": [
+            { "title": "How To Script Hitboxes Properly | Roblox Studio", "channel": "Ludius", "url": "https://www.youtube.com/watch?v=gmz904QpfxU", "type": "video", "length": "6:16", "ai_objectives": ["Replacing .Touched", "Spatial query melee hitboxes", "Per-swing hit deduplication"] },
+            { "title": "How to create a hitbox in Roblox with Spatial Query and OverlapParams", "channel": "Knineteen19", "url": "https://www.youtube.com/watch?v=BsC8px_oXdM", "type": "video", "length": "8:23", "ai_objectives": ["WorldRoot GetPartBoundsInBox", "Reusable OverlapParams filtering"] },
+            { "title": "Bye-bye Raycasting! There's a new kid on the block...", "channel": "Crusherfire", "url": "https://www.youtube.com/watch?v=EIOwGMZYidw", "type": "video", "length": "15:00", "ai_objectives": ["Blockcast, Spherecast, and Shapecast APIs", "Volumetric swept combat hitboxes"] },
+            { "title": "Raycasts and shapecasts | Roblox Studio", "channel": "Roblox Studio in a Minute", "url": "https://www.youtube.com/watch?v=gCkMA6_VIjE", "type": "video", "length": "3:26", "ai_objectives": ["Selecting Raycast vs Blockcast vs Spherecast"] },
+            { "title": "How to ACTUALLY make good hitboxes | Roblox Studio Tutorial", "channel": "endermag", "url": "https://www.youtube.com/watch?v=-oVHaPCOIf4", "type": "video", "length": "14:48", "ai_objectives": ["Fixing phantom misses", "Multi-tick active frames"] },
+            { "title": "How to make hitboxes with no delay [ROBLOX STUDIO]", "channel": "NikkiDZN", "url": "https://www.youtube.com/watch?v=xjhJXqvzE-w", "type": "video", "length": "1:28", "ai_objectives": ["Client-predicted hitboxes with server validation", "Lag compensation"] }
+          ]
+        },
+        {
+          "id": "1.5_magic_projectiles_abilities",
+          "name": "Magia, Proyectiles Raycast, Habilidades [Z]/[X] y Cooldowns",
+          "items": [
+            { "title": "Roblox Studio | Advanced Projectile Tutorial", "channel": "veraktt", "url": "https://www.youtube.com/watch?v=GtqFcyFgIXQ", "type": "video", "length": "25:00", "ai_objectives": ["Client-rendered projectiles", "Server raycast hit validation"] },
+            { "title": "How to make an ADVANCED PROJECTILE? | Roblox Studio", "channel": "JustBeamu", "url": "https://www.youtube.com/watch?v=00LKLVLPZW8", "type": "video", "length": "29:00", "ai_objectives": ["Modular projectile trajectories", "VFX replication and cleanup"] },
+            { "title": "Advanced Projectile Hitbox Tutorial - Roblox (Raycasts)", "channel": "Fusionet", "url": "https://www.youtube.com/watch?v=eWwLylQNd1U", "type": "video", "length": "43:00", "ai_objectives": ["Anti-tunneling stepped raycast simulation for fast magic spells"] },
+            { "title": "The ONLY Raycasting Tutorial You'll EVER NEED", "channel": "script_ing", "url": "https://www.youtube.com/watch?v=YipkISTwGlc", "type": "video", "length": "23:00", "ai_objectives": ["RaycastParams mastery", "Surface normals for spell impact orientation"] },
+            { "title": "How to make Ability/Skill under 5 Minutes | Roblox studio", "channel": "TankunCodingYT", "url": "https://www.youtube.com/watch?v=Mktaip_WuVY", "type": "video", "length": "4:59", "ai_objectives": ["Keybind skill activation", "Server cooldown enforcement"] },
+            { "title": "How To Make A BATTLEGROUNDS GAME In Roblox - 2024", "channel": "polarisprog", "url": "https://www.youtube.com/playlist?list=PLH1di03gos6aX70lrhAVRittXJZaUA9dO", "type": "playlist", "length": "Playlist", "ai_objectives": ["Swappable weapon/class movesets", "Ability cooldown architecture"] }
+          ]
+        },
+        {
+          "id": "1.6_motor6d_aerial_boss_ai",
+          "name": "Armas Motor6D, Combos Aéreos (Uptilt/Downslam) e IA de Jefes y Enemigos",
+          "items": [
+            { "title": "How To Make Weapons Like A Pro | Roblox Studio", "channel": "Ludius", "url": "https://www.youtube.com/watch?v=TB5maVsu5V0", "type": "video", "length": "9:10", "ai_objectives": ["Motor6D animatable weapon equipping", "Replacing rigid Tool welds"] },
+            { "title": "Tutorial del sistema de combate avanzado en Roblox - Parte 1", "channel": "Ampro", "url": "https://www.youtube.com/watch?v=CG_kfH4QJ7w", "type": "video", "length": "21:00", "ai_objectives": ["5-hit M1 combos", "Air launcher / uptilt transitions"] },
+            { "title": "Battlegrounds Combat System Tutorial [Part 3] [DownSlam, UpperCut]", "channel": "The Tomato", "url": "https://www.youtube.com/watch?v=6u1-VkpnSsw", "type": "video", "length": "13:53", "ai_objectives": ["Uppercut and Downslam aerial combos", "Mid-air jump state detection"] },
+            { "title": "Combat System Tutorials", "channel": "Liam 🌈", "url": "https://www.youtube.com/playlist?list=PL172DVXnGg6UkDeNSm65hphjnidt3zFe7", "type": "playlist", "length": "44 videos", "ai_objectives": ["Full multi-weapon combat reference library"] },
+            { "title": "How to Make a Boss Fight in Roblox Studio (Parry, Dodge, Stun & Rage Phase)", "channel": "MrWonderHow", "url": "https://www.youtube.com/watch?v=ycqx8DUniW4", "type": "video", "length": "22:00", "ai_objectives": ["Boss AI phases", "Telegraphed parry/dodge attacks", "Rage phase mechanics"] },
+            { "title": "NPC AI - How to Create a Finite State Machine for AI", "channel": "SimTek Game Development", "url": "https://www.youtube.com/watch?v=4tGM1Ac5fcI", "type": "video", "length": "25:00", "ai_objectives": ["OOP Enemy NPC State Machine"] },
+            { "title": "How to make guard NPCs using a state machine", "channel": "Roblox Creators", "url": "https://www.youtube.com/watch?v=nlVpAZEkxgo", "type": "video", "length": "8:25", "ai_objectives": ["Official typed Luau NPC FSM tick architecture"] },
+            { "title": "Why you need to be using behaviour trees for NPC's // Roblox studio Tutorial", "channel": "pluggnsb", "url": "https://www.youtube.com/watch?v=TxdnHeH1iYc", "type": "video", "length": "8:35", "ai_objectives": ["Behavior trees for tactical ranged/melee enemy AI"] }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "animations",
+      "name": "Animaciones y Game Feel Avanzado",
+      "total_items": 27,
+      "subcategories": [
+        {
+          "id": "2.1_blender_roblox_rigs_graph",
+          "name": "Blender para Animación en Roblox (Rigs IK/FK, Add-ons y Graph Editor)",
+          "items": [
+            { "title": "Roblox Animation in Blender: Full Beginner Guide [2026]", "channel": "Nisky", "url": "https://www.youtube.com/watch?v=eg6COxaPCyo", "type": "video", "length": "7:46", "ai_objectives": ["2026 Blender-Roblox animation addon workflow", "Clean export to Studio"] },
+            { "title": "How To Become a Roblox Animator with Blender (2026)", "channel": "Nisky", "url": "https://www.youtube.com/watch?v=KawVMkCLL44", "type": "video", "length": "25:00", "ai_objectives": ["Dope Sheet and Graph Editor workflow", "Multi-rig combat scenes"] },
+            { "title": "How to make your own roblox rig for blender (FK/Unparented/IK)", "channel": "Krimzon", "url": "https://www.youtube.com/watch?v=KDLglHAi02A", "type": "video", "length": "23:00", "ai_objectives": ["Custom FK/IK/Unparented Roblox rigs in Blender"] },
+            { "title": "How to set up your own ROBLOX rig in blender R6", "channel": "DameDev", "url": "https://www.youtube.com/watch?v=ws8ik6Ts6oA", "type": "video", "length": "9:50", "ai_objectives": ["R6 IK control rig constraints in Blender"] },
+            { "title": "How to use Blender's Graph Editor like a Professional Animator", "channel": "BrianKouhi", "url": "https://www.youtube.com/watch?v=vKgO3NsYORo", "type": "video", "length": "15:00", "ai_objectives": ["Bezier curve mastery", "Overshoot and impact snap"] },
+            { "title": "The SECRET to Smooth Blender Animations - Blender Essentials 03 | Easing & Graph Editor Tutorial", "channel": "ArtSyndrom3", "url": "https://www.youtube.com/watch?v=4Mf2hgb1tP0", "type": "video", "length": "3:42", "ai_objectives": ["Keyframe spacing and non-linear easing"] }
+          ]
+        },
+        {
+          "id": "2.2_combat_weapons_combos_tools",
+          "name": "Animaciones de Combate: Espadas, Puños, Combos M1 y Herramientas Motor6D",
+          "items": [
+            { "title": "How to Animate a Sword Slash [Moon Animator]", "channel": "Thundey", "url": "https://www.youtube.com/watch?v=KneO6y3FebM", "type": "video", "length": "24:00", "ai_objectives": ["Sword slash arcs", "Torso wind-up and easing in Moon Animator"] },
+            { "title": "How to make an Attack Animation in 4 Minutes [Roblox Blender Tutorial]", "channel": "distovi", "url": "https://www.youtube.com/watch?v=bzS9B3-iVH0", "type": "video", "length": "3:51", "ai_objectives": ["Readable key poses in Blender", "Anticipation and follow-through"] },
+            { "title": "How to Animate Combos in Roblox Studio in 3 minutes (Beginner Friendly)", "channel": "distovi", "url": "https://www.youtube.com/watch?v=7cMjUAtkB8k", "type": "video", "length": "3:21", "ai_objectives": ["Seamless M1 combo chaining", "Roblox Studio Curve Editor"] },
+            { "title": "ANIMATE TOOLS EASILY in Roblox + Blender (R6 IK/FK)", "channel": "CarmFX", "url": "https://www.youtube.com/watch?v=sZE-Ztn8opY", "type": "video", "length": "11:28", "ai_objectives": ["Motor6D tool rigging", "Joint weapon+character export from Blender"] },
+            { "title": "\"Unparented\" Animatable Weapons in Blender (Roblox Blender Tutorial)", "channel": "Hazaze", "url": "https://www.youtube.com/watch?v=Frvjx-rQ5gQ", "type": "video", "length": "3:39", "ai_objectives": ["Two-handed grips", "Staff spins and weapon hand swaps"] },
+            { "title": "How to make PUNCH animations in ROBLOX STUDIO! [Moon Animator Tutorial]", "channel": "MonkeyDev", "url": "https://www.youtube.com/watch?v=WZyvOpIiaYE", "type": "video", "length": "8:53", "ai_objectives": ["Snappy punch combos in Moon Animator 2"] },
+            { "title": "Expert Roblox Blender/Moon Punch Animation tutorial", "channel": "Nate.Animations", "url": "https://www.youtube.com/watch?v=xkHILCmgbig", "type": "video", "length": "16:00", "ai_objectives": ["Hip/torso weight transfer", "Asymmetric attack rhythm"] },
+            { "title": "Moon Animator Tutorial's", "channel": "DeadlineVolt", "url": "https://www.youtube.com/playlist?list=PLtNxMlkj3jueioWviIhqJ507294cPCkgQ", "type": "playlist", "length": "77 videos", "ai_objectives": ["Comprehensive Moon Animator combat, camera, and effect reference"] }
+          ]
+        },
+        {
+          "id": "2.3_locomotion_idle_victim_reactions",
+          "name": "Locomoción, Idle, Dash y Reacciones de Impacto (Victim Animations)",
+          "items": [
+            { "title": "How to animate walking? | Roblox Animation | Roblox Moon Animator", "channel": "v-film-studio", "url": "https://www.youtube.com/watch?v=TMeQQYcB2Cg", "type": "video", "length": "14:34", "ai_objectives": ["Contact/Down/Passing/Up walk cycle poses"] },
+            { "title": "[Moon Animator] How to make run cycles", "channel": "Chesburbger", "url": "https://www.youtube.com/watch?v=uMX291GehSc", "type": "video", "length": "1:34", "ai_objectives": ["Dynamic forward-lean sprint cycles"] },
+            { "title": "fastest way to make smooth idle animations in 5 minutes [roblox blender tutorial]", "channel": "distovi", "url": "https://www.youtube.com/watch?v=a4rmu494v7c", "type": "video", "length": "4:28", "ai_objectives": ["Overlapping breathing motion for combat idles"] },
+            { "title": "How to Make a Smooth Idle Animation | Moon Animator 2 Roblox Studio", "channel": "devvres", "url": "https://www.youtube.com/watch?v=H20S8SDGxBs", "type": "video", "length": "2:37", "ai_objectives": ["Seamless looping idles in Moon Animator 2"] },
+            { "title": "[JJS] How to make victim animations", "channel": "ronz", "url": "https://www.youtube.com/watch?v=K9ki19XWZPw", "type": "video", "length": "1:58", "ai_objectives": ["Two-rig synced victim hit reactions, staggers, and knockbacks"] }
+          ]
+        },
+        {
+          "id": "2.4_principles_events_impact_hitstop",
+          "name": "Principios de Combate, Smear Frames, GetMarkerReachedSignal, Impact Frames e Hitstop",
+          "items": [
+            { "title": "ANTICIPATION - The 12 Principles of Animation in Games", "channel": "New Frame Plus", "url": "https://www.youtube.com/watch?v=28s1Hv3Zqlo", "type": "video", "length": "7:52", "ai_objectives": ["Balancing combat anticipation readability with responsive input"] },
+            { "title": "What Are Animation Smears REALLY For? - Doodley", "channel": "Doodley", "url": "https://www.youtube.com/watch?v=P9f3Dqj7bjE", "type": "video", "length": "13:02", "ai_objectives": ["Smear frames and motion trails to sell high-speed swings"] },
+            { "title": "Make Your Animations 10x Better with Animation Events", "channel": "Develuper", "url": "https://www.youtube.com/watch?v=d5GGIJJyMpg", "type": "video", "length": "8:05", "ai_objectives": ["GetMarkerReachedSignal in Luau", "Frame-accurate hitboxes, VFX, and SFX"] },
+            { "title": "How to SYNC VFX with your Animations in Moon Animator (Roblox Studio Tutorial)", "channel": "Hazaze", "url": "https://www.youtube.com/watch?v=RKX4zPPAsAA", "type": "video", "length": "6:50", "ai_objectives": ["Authoring animation events in Moon Animator and syncing VFX"] },
+            { "title": "Make Your Attacks Feel POWERFUL in Roblox", "channel": "Develuper", "url": "https://www.youtube.com/watch?v=KdARoj-IWds", "type": "video", "length": "7:36", "ai_objectives": ["Hitstop, directional camera shake, impact frames, and layered SFX"] },
+            { "title": "How To Impact Frames Like A Pro | Roblox Studio", "channel": "Ludius", "url": "https://www.youtube.com/watch?v=HFzij1UTLhE", "type": "video", "length": "8:08", "ai_objectives": ["Scripting anime-style impact frames for heavy finishers and guard breaks"] },
+            { "title": "Eight Hit Stop Techniques [Design Specifics]", "channel": "Masahiro Sakurai on Creating Games", "url": "https://www.youtube.com/watch?v=tycbMSjDDLg", "type": "video", "length": "5:32", "ai_objectives": ["8 professional hitstop techniques", "Impact scaling and victim vibration"] },
+            { "title": "A.B.I.torial: What Is Hitstop?", "channel": "SugarPunch", "url": "https://www.youtube.com/watch?v=s4HKw7Hqqd0", "type": "video", "length": "7:07", "ai_objectives": ["Hitstop timing psychology (35 ms light vs 65 ms heavy/parry)"] }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "animations_block_2",
+      "name": "Animaciones — Bloque 2: Especialización, Procedural, Cinemática y Luau Avanzado",
+      "total_items": 44,
+      "subcategories": [
+        {
+          "id": "3.1_heavy_weapons_two_handed",
+          "name": "Armas Pesadas, Espadones, Guadañas, Lanzas y Combate a Dos Manos",
+          "items": [
+            { "title": "Working with Weapons | Two Handed Swords", "channel": "Cascadeur - The Future of Animation", "url": "https://www.youtube.com/watch?v=LNAEFV_X4aU", "type": "video", "length": "16:00", "ai_objectives": ["Two-handed grip alignment", "Heavy sword weight transfer"] },
+            { "title": "Comfortable two-handed weapon rig | Blender tutorial", "channel": "Kridaran Art", "url": "https://www.youtube.com/watch?v=PnM_owhbhb0", "type": "video", "length": "8:13", "ai_objectives": ["Blender two-handed weapon constraint rig for greatswords/spears/scythes"] },
+            { "title": "Animating HEAVY Weight (Objects, Punches, Throwing)", "channel": "Sir Wade Neistadt", "url": "https://www.youtube.com/watch?v=ZYKAMCZq2UI", "type": "video", "length": "10:16", "ai_objectives": ["Selling heavy mass", "Weapon drag and momentum recovery"] },
+            { "title": "How to ANIMATE SWORD COMBAT Part 1", "channel": "Gogan", "url": "https://www.youtube.com/watch?v=sBNDzqO8ZT8", "type": "video", "length": "1:17:15", "ai_objectives": ["Full 4-hit sword combo blocking, timing, rhythm and polish"] },
+            { "title": "How to Animate Weapons in Roblox V2 (Tutorial)", "channel": "Draco", "url": "https://www.youtube.com/watch?v=0wD04pZtedk", "type": "video", "length": "5:02", "ai_objectives": ["Attached weapon rig workflow across Studio, Moon Animator, and Blender"] },
+            { "title": "How to Animate WEAPONS | Moon Animator Tutorial", "channel": "cherrier", "url": "https://www.youtube.com/watch?v=fEx7pJunN84", "type": "video", "length": "3:05", "ai_objectives": ["Single-part and multi-part weapon animation in Moon Animator"] }
+          ]
+        },
+        {
+          "id": "3.2_magic_casting_catalysts_anime",
+          "name": "Magia, Báculos, Orbes Catalizadores y Movimientos Especiales Anime",
+          "items": [
+            { "title": "VFX Academy: How to use Moon Animator for Roblox VFX", "channel": "Plebarae", "url": "https://www.youtube.com/watch?v=2J5n4xqUf3s", "type": "video", "length": "7:18", "ai_objectives": ["Choreographing character casting alongside spell meshes in Moon Animator"] },
+            { "title": "HOW TO Make Anime Moves In Blender! | Easy VFX Tutorial!", "channel": "BlenderBuilder", "url": "https://www.youtube.com/watch?v=3_TB6R_FeDE", "type": "video", "length": "4:27", "ai_objectives": ["Timing stylized anime special moves in Blender"] },
+            { "title": "How to make Impact Frames EASILY!", "channel": "Maplestorm", "url": "https://www.youtube.com/watch?v=pS6UkQJYvKI", "type": "video", "length": "16:51", "ai_objectives": ["3 techniques for anime impact frames on ultimates and guard breaks"] },
+            { "title": "Tutorial: How to add Animation Events to Create Magic Spells in Your Game", "channel": "Infinity PBR • Magic Pig Games", "url": "https://www.youtube.com/watch?v=5hp9H0t1gP4", "type": "video", "length": "5:46", "ai_objectives": ["CastCharge/CastRelease/CastRecovery animation event synchronization"] },
+            { "title": "Catalyst Attacks/Abilities - Part 1 - Intro", "channel": "Christopher Hsing", "url": "https://www.youtube.com/watch?v=-OXt8Cmt0Jc", "type": "video", "length": "9:45", "ai_objectives": ["Magic catalyst/orb/grimoire posing and spell choreography"] }
+          ]
+        },
+        {
+          "id": "3.3_jumps_landings_mobility",
+          "name": "Saltos, Aterrizajes (Landings) y Transiciones de Movilidad",
+          "items": [
+            { "title": "Advanced Movement Tutorial | Part 4 | Landing Animations | Roblox Studio", "channel": "KatanaBladeHD", "url": "https://www.youtube.com/watch?v=5K-Md7m3kQw", "type": "video", "length": "12:15", "ai_objectives": ["Height-aware light/heavy landing animation triggers in Luau"] },
+            { "title": "Blender 2.83 : Jumping Animations Tutorial (In 2 Minutes!!!)", "channel": "Royal Skies", "url": "https://www.youtube.com/watch?v=UEU7EPmpoJA", "type": "video", "length": "2:28", "ai_objectives": ["4 key jump poses: crouch, launch, apex, landing compression"] },
+            { "title": "How To Animate A Jump Animation (Episode 15) | How To Be A 3D Animator 2020", "channel": "BrianKouhi", "url": "https://www.youtube.com/watch?v=VvTEovuTCgA", "type": "video", "length": "7:27", "ai_objectives": ["Gravity curve spacing and hang-time in Graph Editor"] }
+          ]
+        },
+        {
+          "id": "3.4_custom_rigs_monsters_bosses",
+          "name": "Rigs Personalizados, Monstruos, Cuadrúpedos y Jefes (AnimationController)",
+          "items": [
+            { "title": "How to import custom models and animations in Roblox Studio", "channel": "complexequilibria", "url": "https://www.youtube.com/watch?v=PxJVmfZXWj8", "type": "video", "length": "2:51", "ai_objectives": ["FBX import of custom rigged creatures and animations into Studio"] },
+            { "title": "!!Bone animations in Roblox!!", "channel": "Sirius Kawana", "url": "https://www.youtube.com/watch?v=pvzAeZ7sess", "type": "video", "length": "3:47", "ai_objectives": ["Skinned mesh / Bone deformation animations in Roblox"] },
+            { "title": "Animation Controller - Roblox Scripting Tutorial", "channel": "Suphi Kaner", "url": "https://www.youtube.com/watch?v=ZPviBfpPloE", "type": "video", "length": "24:00", "ai_objectives": ["Scripting AnimationController + Animator for non-humanoid bosses"] },
+            { "title": "ROBLOX ANIMATION CONTROLLER | NON-HUMANOID RIGS", "channel": "PrizeCP Roblox", "url": "https://www.youtube.com/watch?v=Wcd2xUdTvNg", "type": "video", "length": "7:00", "ai_objectives": ["Playing AnimationTracks on Humanoid-free custom models"] },
+            { "title": "How to Rig a Four-Legged Animal in Blender | Rigify Quadruped Tutorial", "channel": "What Make Art", "url": "https://www.youtube.com/watch?v=x7mb93MN_bg", "type": "video", "length": "5:31", "ai_objectives": ["Rigify quadruped setup for beast/monster bosses"] },
+            { "title": "How to animate an animal WALK cycle", "channel": "Kuzillon", "url": "https://www.youtube.com/watch?v=fzaSRNTbJX8", "type": "video", "length": "4:56", "ai_objectives": ["Quadruped footfall order, spine sway, and weight shift"] }
+          ]
+        },
+        {
+          "id": "3.5_procedural_ikcontrol_luau",
+          "name": "Animación Procedural e IKControl Dinámico en Roblox Luau",
+          "items": [
+            { "title": "Inverse Kinematics | Roblox Studio IK guide", "channel": "Paul1Rb", "url": "https://www.youtube.com/watch?v=iWRlgOw8fW4", "type": "video", "length": "6:03", "ai_objectives": ["IKControl setup for dynamic foot placement and arm targeting"] },
+            { "title": "Inverse Kinematics, HingeConstraint - Roblox Scripting Tutorial", "channel": "Suphi Kaner", "url": "https://www.youtube.com/watch?v=8fV-XOOj6O4", "type": "video", "length": "59:03", "ai_objectives": ["Deep Luau IKControl and joint constraint programming"] },
+            { "title": "How to USE Inverse Kinematics in Roblox Studio", "channel": "Rustysillyband", "url": "https://www.youtube.com/watch?v=LeMQfVy-YC8", "type": "video", "length": "10:28", "ai_objectives": ["ChainRoot, EndEffector, Target, and Pole setup via Luau"] },
+            { "title": "How To EASILY Make Procedural Animations In Roblox", "channel": "Roox4", "url": "https://www.youtube.com/watch?v=DPpAsjUr278", "type": "video", "length": "6:46", "ai_objectives": ["Raycast-driven procedural stepping for legs and creatures"] },
+            { "title": "How to make a Directional Movement System on Roblox Studio", "channel": "devdump", "url": "https://www.youtube.com/watch?v=aP_VzBxrPOA", "type": "video", "length": "7:06", "ai_objectives": ["Procedural character lean/tilt driven by movement velocity"] },
+            { "title": "Rotate Head to Camera Direction! - Roblox (Motor6D CFrame and Trigonometry)", "channel": "okeanskiy", "url": "https://www.youtube.com/watch?v=mdXRnNb0S6o", "type": "video", "length": "14:49", "ai_objectives": ["Smooth head and upper-torso look-at aiming via Motor6D C0"] }
+          ]
+        },
+        {
+          "id": "3.6_camera_cutscenes_dual_finishers",
+          "name": "Cámaras Animadas, Cutscenes de Jefes y Finishers de 2 Rigs",
+          "items": [
+            { "title": "How to USE/ANIMATE your CAMERA in MOON ANIMATOR | In Depth Tutorial!", "channel": "Plutonium", "url": "https://www.youtube.com/watch?v=0s6QCAIEY8A", "type": "video", "length": "4:31", "ai_objectives": ["Camera keyframes, FOV changes, and cutscene easing in Moon Animator"] },
+            { "title": "Moon Animator Camera and Export Camera Animation from Blender Tutorial (Roblox | Blender)", "channel": "R1N", "url": "https://www.youtube.com/watch?v=Iw9kzUc6R0M", "type": "video", "length": "8:10", "ai_objectives": ["Exporting Blender camera animations into Moon Animator / Roblox"] },
+            { "title": "Moon Animator Camera and Export Animation from Blender Tutorial/FOV import", "channel": "Lian", "url": "https://www.youtube.com/watch?v=3DMoT3AARqE", "type": "video", "length": "4:03", "ai_objectives": ["Importing Blender FOV keyframes alongside camera motion"] },
+            { "title": "How to make Cutscenes in Roblox Studio (Camera-Movement/Animations/VFX/Subtitles)", "channel": "Jayyy", "url": "https://www.youtube.com/watch?v=APfRtdLkcYc", "type": "video", "length": "3:49", "ai_objectives": ["Scriptable camera playback with character animations, VFX, and subtitles"] },
+            { "title": "How to Animate an ENTIRE SCENE with ROBLOX STUDIO!!!", "channel": "Chicken Nugget Man Official", "url": "https://www.youtube.com/watch?v=HhJxk4Fzneg", "type": "video", "length": "3:49", "ai_objectives": ["Multi-character and prop choreography in Studio"] },
+            { "title": "How to ANIMATE 2 Rigs in MOON ANIMATOR | Tutorial #5", "channel": "Plutonium", "url": "https://www.youtube.com/watch?v=BrqFa_6diJc", "type": "video", "length": "3:40", "ai_objectives": ["Synced 2-rig animation for ripostes, grabs, and finishers"] }
+          ]
+        },
+        {
+          "id": "3.7_principles_arcs_overlap_cloaks",
+          "name": "Maestría en Principios: Peso, Arcos, Follow-Through y Capas/Cabello",
+          "items": [
+            { "title": "12 Principles of Animation (Official Full Series)", "channel": "AlanBeckerTutorials", "url": "https://www.youtube.com/watch?v=uDqjIdI4bF4", "type": "video", "length": "24:00", "ai_objectives": ["Complete 12 principles reference for action animation"] },
+            { "title": "The principles of animation in Blender", "channel": "Pierrick Picaut", "url": "https://www.youtube.com/watch?v=QqBxR1QuemQ", "type": "video", "length": "16:00", "ai_objectives": ["Applying silhouettes, spacing, weight, and overlap in Blender 3D"] },
+            { "title": "Blender's animation tool you should always use", "channel": "Pierrick Picaut", "url": "https://www.youtube.com/watch?v=5QAdQwCRbBM", "type": "video", "length": "13:01", "ai_objectives": ["Using Blender Motion Paths to polish clean weapon swing arcs"] },
+            { "title": "Animating with Arcs", "channel": "The Art of Aaron Blaise", "url": "https://www.youtube.com/watch?v=GHf8ie4Nq9Y", "type": "video", "length": "6:03", "ai_objectives": ["Curved limb and weapon arcs to eliminate robotic motion"] },
+            { "title": "Principles of Animation - Follow Through and Overlapping Action", "channel": "Dsource Ekalpa India", "url": "https://www.youtube.com/watch?v=vVg9fM0I2bA", "type": "video", "length": "2:08", "ai_objectives": ["Staggered joint timing and drag on secondary appendages"] },
+            { "title": "Animate fluid / flowing hair with overlap", "channel": "Animate with Dermot", "url": "https://www.youtube.com/watch?v=dDJNzCtp3bg", "type": "video", "length": "18:00", "ai_objectives": ["Wave-principle C/S-curve overlap for flowing anime hair, cloaks, and robes"] }
+          ]
+        },
+        {
+          "id": "3.8_advanced_luau_animation_scripting",
+          "name": "Scripting Avanzado de Animaciones en Luau (Priorities, Blending y Animate)",
+          "items": [
+            { "title": "Animations (Rigs, Editor, Tracks) - Roblox Advanced Scripting #20 (2024)", "channel": "BrawlDev", "url": "https://www.youtube.com/watch?v=zSK7bOoxuig", "type": "video", "length": "31:04", "ai_objectives": ["AnimationTrack, AnimationPriority, AdjustWeight, AdjustSpeed, and FadeTime"] },
+            { "title": "How to Animate NPCs in Roblox Studio", "channel": "GnomeCode", "url": "https://www.youtube.com/watch?v=0295ALTs538", "type": "video", "length": "7:47", "ai_objectives": ["NPC animation replication and custom Luau animation controllers"] },
+            { "title": "How to Change Default Animations in ROBLOX STUDIO (IDLE, WALKING, RUNNING ...)", "channel": "script_ing", "url": "https://www.youtube.com/watch?v=sr34MYv35XU", "type": "video", "length": "7:31", "ai_objectives": ["Forking Roblox's default Animate script for per-weapon locomotion"] },
+            { "title": "Roblox Graph Editor Tutorial 2022 (for default animator)", "channel": "Snale", "url": "https://www.youtube.com/watch?v=Rm0rGajT5e4", "type": "video", "length": "3:13", "ai_objectives": ["Using Roblox Studio's built-in Curve/Graph Editor tangents"] },
+            { "title": "Fixing Roblox Action Animation Bugs - Simple Tutorial", "channel": "Dragon DEV", "url": "https://www.youtube.com/watch?v=43NfSyx7Fcw", "type": "video", "length": "1:29", "ai_objectives": ["Fixing weighted animation blending bugs with Action2/Action3/Action4 priorities"] },
+            { "title": "Animations and Animation Editor in Roblox Studio Tutorial 2026 #robloxstudio #roblox", "channel": "deveLOL", "url": "https://www.youtube.com/watch?v=fAQXqkmXt_Y", "type": "video", "length": "14:31", "ai_objectives": ["2026 Roblox Studio Animation Editor workflow for R6/R15"] }
+          ]
+        }
+      ]
+    }
+  ]
+}

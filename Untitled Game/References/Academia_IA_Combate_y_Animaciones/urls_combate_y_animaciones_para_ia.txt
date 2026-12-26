@@ -1,0 +1,152 @@
+# ==============================================================================
+# ACADEMIA IA - COMBATE Y ANIMACIONES DEEP-DIVE (64 ENLACES DIRECTOS VERIFICADOS)
+# Listo para copiar y pegar por sub-modulo en NotebookLM, Gemini o RAG
+# ==============================================================================
+
+# --- 1.1 ARQUITECTURA DE COMBATE, FSM E INPUT BUFFERING (6) ---
+https://www.youtube.com/watch?v=OIirdh4C7L4
+https://www.youtube.com/watch?v=WImDkrf3sAo
+https://www.youtube.com/watch?v=Aoc9HkGHu_8
+https://www.youtube.com/watch?v=bFt5N1vpa6I
+https://www.youtube.com/playlist?list=PL4CHT4GnImNgLJiE5Z7WREYQGlJTKISjU
+https://www.youtube.com/watch?v=z2Q9fDylBtw
+
+# --- 1.2 PARRY, PERFECT BLOCK, POSTURA Y GUARD BREAK (6) ---
+https://www.youtube.com/watch?v=2werIyt9D4s
+https://www.youtube.com/watch?v=H3YLqg_s5dU
+https://www.youtube.com/watch?v=6cVfx2cwUJY
+https://www.youtube.com/watch?v=keL679HlDwU
+https://www.youtube.com/watch?v=lCy-4tc7Z_M
+https://www.youtube.com/playlist?list=PLam4UCb4VtQD4S166Y8hRA8L7BDoXWStt
+
+# --- 1.3 DASH DIRECCIONAL, I-FRAMES, STUN, KNOCKBACK Y RAGDOLL (5) ---
+https://www.youtube.com/watch?v=MAEXJh5SCRM
+https://www.youtube.com/watch?v=84233rrWZcw
+https://www.youtube.com/watch?v=5owm3Ok1zgc
+https://www.youtube.com/watch?v=RnXKmpmEJ3s
+https://www.youtube.com/watch?v=C7wsyVQ-v4Q
+
+# --- 1.4 HITBOXES MODERNAS (SPATIAL QUERY / SHAPECAST) Y LAG COMPENSATION (6) ---
+https://www.youtube.com/watch?v=gmz904QpfxU
+https://www.youtube.com/watch?v=BsC8px_oXdM
+https://www.youtube.com/watch?v=EIOwGMZYidw
+https://www.youtube.com/watch?v=gCkMA6_VIjE
+https://www.youtube.com/watch?v=-oVHaPCOIf4
+https://www.youtube.com/watch?v=xjhJXqvzE-w
+
+# --- 1.5 MAGIA, PROYECTILES RAYCAST, HABILIDADES Y COOLDOWNS (6) ---
+https://www.youtube.com/watch?v=GtqFcyFgIXQ
+https://www.youtube.com/watch?v=00LKLVLPZW8
+https://www.youtube.com/watch?v=eWwLylQNd1U
+https://www.youtube.com/watch?v=YipkISTwGlc
+https://www.youtube.com/watch?v=Mktaip_WuVY
+https://www.youtube.com/playlist?list=PLH1di03gos6aX70lrhAVRittXJZaUA9dO
+
+# --- 1.6 ARMAS MOTOR6D, COMBOS AEREOS E IA DE JEFES/ENEMIGOS (8) ---
+https://www.youtube.com/watch?v=TB5maVsu5V0
+https://www.youtube.com/watch?v=CG_kfH4QJ7w
+https://www.youtube.com/watch?v=6u1-VkpnSsw
+https://www.youtube.com/playlist?list=PL172DVXnGg6UkDeNSm65hphjnidt3zFe7
+https://www.youtube.com/watch?v=ycqx8DUniW4
+https://www.youtube.com/watch?v=4tGM1Ac5fcI
+https://www.youtube.com/watch?v=nlVpAZEkxgo
+https://www.youtube.com/watch?v=TxdnHeH1iYc
+
+# --- 2.1 BLENDER PARA ANIMACION EN ROBLOX (IK RIGS Y GRAPH EDITOR) (6) ---
+https://www.youtube.com/watch?v=eg6COxaPCyo
+https://www.youtube.com/watch?v=KawVMkCLL44
+https://www.youtube.com/watch?v=KDLglHAi02A
+https://www.youtube.com/watch?v=ws8ik6Ts6oA
+https://www.youtube.com/watch?v=vKgO3NsYORo
+https://www.youtube.com/watch?v=4Mf2hgb1tP0
+
+# --- 2.2 ANIMACIONES DE COMBATE: ESPADAS, PUNOS, COMBOS Y TOOLS MOTOR6D (8) ---
+https://www.youtube.com/watch?v=KneO6y3FebM
+https://www.youtube.com/watch?v=bzS9B3-iVH0
+https://www.youtube.com/watch?v=7cMjUAtkB8k
+https://www.youtube.com/watch?v=sZE-Ztn8opY
+https://www.youtube.com/watch?v=Frvjx-rQ5gQ
+https://www.youtube.com/watch?v=WZyvOpIiaYE
+https://www.youtube.com/watch?v=xkHILCmgbig
+https://www.youtube.com/playlist?list=PLtNxMlkj3jueioWviIhqJ507294cPCkgQ
+
+# --- 2.3 LOCOMOCION, IDLE, DASH Y REACCIONES DE IMPACTO (5) ---
+https://www.youtube.com/watch?v=TMeQQYcB2Cg
+https://www.youtube.com/watch?v=uMX291GehSc
+https://www.youtube.com/watch?v=a4rmu494v7c
+https://www.youtube.com/watch?v=H20S8SDGxBs
+https://www.youtube.com/watch?v=K9ki19XWZPw
+
+# --- 2.4 PRINCIPIOS, SMEARS, ANIMATION EVENTS, IMPACT FRAMES E HITSTOP (8) ---
+https://www.youtube.com/watch?v=28s1Hv3Zqlo
+https://www.youtube.com/watch?v=P9f3Dqj7bjE
+https://www.youtube.com/watch?v=d5GGIJJyMpg
+https://www.youtube.com/watch?v=RKX4zPPAsAA
+https://www.youtube.com/watch?v=KdARoj-IWds
+https://www.youtube.com/watch?v=HFzij1UTLhE
+https://www.youtube.com/watch?v=tycbMSjDDLg
+https://www.youtube.com/watch?v=s4HKw7Hqqd0
+
+# ==============================================================================
+# BLOQUE 2 DE ANIMACIONES: ESPECIALIZACION, PROCEDURAL, CINEMATICA Y LUAU (44)
+# ==============================================================================
+
+# --- 3.1 ARMAS PESADAS, ESPADONES, GUADANAS, LANZAS Y DOS MANOS (6) ---
+https://www.youtube.com/watch?v=LNAEFV_X4aU
+https://www.youtube.com/watch?v=PnM_owhbhb0
+https://www.youtube.com/watch?v=ZYKAMCZq2UI
+https://www.youtube.com/watch?v=sBNDzqO8ZT8
+https://www.youtube.com/watch?v=0wD04pZtedk
+https://www.youtube.com/watch?v=fEx7pJunN84
+
+# --- 3.2 MAGIA, BACULOS, ORBES CATALIZADORES Y MOVIMIENTOS ANIME (5) ---
+https://www.youtube.com/watch?v=2J5n4xqUf3s
+https://www.youtube.com/watch?v=3_TB6R_FeDE
+https://www.youtube.com/watch?v=pS6UkQJYvKI
+https://www.youtube.com/watch?v=5hp9H0t1gP4
+https://www.youtube.com/watch?v=-OXt8Cmt0Jc
+
+# --- 3.3 SALTOS, ATERRIZAJES Y TRANSICIONES DE MOVILIDAD (3) ---
+https://www.youtube.com/watch?v=5K-Md7m3kQw
+https://www.youtube.com/watch?v=UEU7EPmpoJA
+https://www.youtube.com/watch?v=VvTEovuTCgA
+
+# --- 3.4 RIGS PERSONALIZADOS, MONSTRUOS, CUADRUPEDOS Y JEFES (6) ---
+https://www.youtube.com/watch?v=PxJVmfZXWj8
+https://www.youtube.com/watch?v=pvzAeZ7sess
+https://www.youtube.com/watch?v=ZPviBfpPloE
+https://www.youtube.com/watch?v=Wcd2xUdTvNg
+https://www.youtube.com/watch?v=x7mb93MN_bg
+https://www.youtube.com/watch?v=fzaSRNTbJX8
+
+# --- 3.5 ANIMACION PROCEDURAL E IKCONTROL EN LUAU (6) ---
+https://www.youtube.com/watch?v=iWRlgOw8fW4
+https://www.youtube.com/watch?v=8fV-XOOj6O4
+https://www.youtube.com/watch?v=LeMQfVy-YC8
+https://www.youtube.com/watch?v=DPpAsjUr278
+https://www.youtube.com/watch?v=aP_VzBxrPOA
+https://www.youtube.com/watch?v=mdXRnNb0S6o
+
+# --- 3.6 CAMARAS ANIMADAS, CUTSCENES DE JEFES Y FINISHERS DE 2 RIGS (6) ---
+https://www.youtube.com/watch?v=0s6QCAIEY8A
+https://www.youtube.com/watch?v=Iw9kzUc6R0M
+https://www.youtube.com/watch?v=3DMoT3AARqE
+https://www.youtube.com/watch?v=APfRtdLkcYc
+https://www.youtube.com/watch?v=HhJxk4Fzneg
+https://www.youtube.com/watch?v=BrqFa_6diJc
+
+# --- 3.7 PRINCIPIOS DE ANIMACION: PESO, ARCOS, FOLLOW-THROUGH Y CAPAS/CABELLO (6) ---
+https://www.youtube.com/watch?v=uDqjIdI4bF4
+https://www.youtube.com/watch?v=QqBxR1QuemQ
+https://www.youtube.com/watch?v=5QAdQwCRbBM
+https://www.youtube.com/watch?v=GHf8ie4Nq9Y
+https://www.youtube.com/watch?v=vVg9fM0I2bA
+https://www.youtube.com/watch?v=dDJNzCtp3bg
+
+# --- 3.8 SCRIPTING AVANZADO DE ANIMACIONES EN LUAU (6) ---
+https://www.youtube.com/watch?v=zSK7bOoxuig
+https://www.youtube.com/watch?v=0295ALTs538
+https://www.youtube.com/watch?v=sr34MYv35XU
+https://www.youtube.com/watch?v=Rm0rGajT5e4
+https://www.youtube.com/watch?v=43NfSyx7Fcw
+https://www.youtube.com/watch?v=fAQXqkmXt_Y

@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 850" width="1400" height="850">
+  <defs>
+    <radialGradient id="parchment" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#F5ECD7"/>
+      <stop offset="75%" stop-color="#E9DBC0"/>
+      <stop offset="100%" stop-color="#D4C09B"/>
+    </radialGradient>
+    <linearGradient id="sea" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CBD8DC"/>
+      <stop offset="50%" stop-color="#B7C9D1"/>
+      <stop offset="100%" stop-color="#9EB4C0"/>
+    </linearGradient>
+    <linearGradient id="valenoraLand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCE2BE"/>
+      <stop offset="55%" stop-color="#C9D4A6"/>
+      <stop offset="100%" stop-color="#B9C395"/>
+    </linearGradient>
+    <linearGradient id="drakenvaelLand" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D8B37C"/>
+      <stop offset="35%" stop-color="#C89E74"/>
+      <stop offset="68%" stop-color="#BFC8D1"/>
+      <stop offset="100%" stop-color="#DCE4EC"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#241E19" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Base Ocean + Parchment Frame -->
+  <rect width="1400" height="850" fill="url(#sea)"/>
+  <!-- Subtle ocean wave lines -->
+  <g stroke="#8AA2B0" stroke-width="1.2" opacity="0.38" fill="none">
+    <path d="M40 120 Q80 110 120 120 T200 120"/>
+    <path d="M560 520 Q600 510 640 520 T720 520"/>
+    <path d="M620 260 Q660 250 700 260 T780 260"/>
+    <path d="M1150 740 Q1190 730 1230 740 T1310 740"/>
+    <path d="M80 760 Q120 750 160 760 T240 760"/>
+    <path d="M500 690 Q540 680 580 690 T660 690"/>
+  </g>
+
+  <!-- REGION 1: TIERRAS CENTRALES DE VALENORA (South-West Continent) -->
+  <path d="M90 360 C130 270, 260 230, 390 255 C480 270, 560 330, 585 425 C615 510, 575 610, 495 665 C415 720, 290 740, 195 700 C110 665, 65 565, 75 465 Z"
+        fill="url(#valenoraLand)" stroke="#6B5A45" stroke-width="3" filter="url(#softShadow)"/>
+  <path d="M96 362 C136 278, 260 240, 386 263 C472 278, 550 335, 574 426 C603 508, 566 602, 488 656 C410 710, 290 728, 198 690 C118 657, 76 562, 85 466 Z"
+        fill="none" stroke="#8F7E64" stroke-width="1" stroke-dasharray="4 4" opacity="0.6"/>
+
+  <!-- Valenora Geography: Lago Espejo, River, Birch Forest, Hills -->
+  <ellipse cx="445" cy="405" rx="52" ry="30" fill="#9BC0D0" stroke="#5B7888" stroke-width="2"/>
+  <path d="M445 435 C430 495, 360 555, 315 620 C295 650, 265 670, 240 712" fill="none" stroke="#85AEC0" stroke-width="7" stroke-linecap="round"/>
+  <!-- Birch forest cluster -->
+  <g fill="#7A9B6A" stroke="#4D6642" stroke-width="1.2">
+    <circle cx="290" cy="360" r="14"/><circle cx="310" cy="350" r="16"/><circle cx="328" cy="366" r="13"/>
+    <circle cx="275" cy="378" r="12"/><circle cx="302" cy="376" r="14"/><circle cx="338" cy="382" r="11"/>
+    <circle cx="255" cy="355" r="11"/><circle cx="348" cy="355" r="12"/>
+  </g>
+  <!-- Quarry hills -->
+  <g fill="#A89F8D" stroke="#635A4C" stroke-width="1.5">
+    <polygon points="150,485 182,440 214,485"/>
+    <polygon points="188,492 216,455 244,492"/>
+  </g>
+
+  <!-- REGION 2: MARCA SEPTENTRIONAL DE DRAKENVAEL (North-East Continent) -->
+  <path d="M750 475 C730 385, 765 265, 855 185 C955 100, 1125 80, 1245 135 C1335 178, 1345 310, 1310 420 C1275 535, 1205 630, 1085 675 C975 715, 835 675, 785 590 Z"
+        fill="url(#drakenvaelLand)" stroke="#524A46" stroke-width="3" filter="url(#softShadow)"/>
+  <path d="M760 472 C742 387, 775 272, 862 194 C958 112, 1122 92, 1237 145 C1323 185, 1332 310, 1298 416 C1265 528, 1197 620, 1081 664 C976 702, 842 664, 794 584 Z"
+        fill="none" stroke="#6E6662" stroke-width="1" stroke-dasharray="4 4" opacity="0.55"/>
+
+  <!-- Drakenvael Geography: Golden Canyon, Frost Peaks, Obsidian Crater -->
+  <!-- Autumn golden trees -->
+  <g fill="#C97B36" stroke="#7A451C" stroke-width="1.2">
+    <circle cx="850" cy="540" r="15"/><circle cx="875" cy="528" r="16"/><circle cx="898" cy="548" r="14"/>
+    <circle cx="835" cy="560" r="12"/><circle cx="868" cy="562" r="13"/><circle cx="916" cy="535" r="12"/>
+  </g>
+  <!-- Snowy Mountain Range -->
+  <g stroke="#4E5863" stroke-width="1.8">
+    <polygon points="940,340 990,255 1040,340" fill="#8C99A6"/>
+    <polygon points="972,285 990,255 1008,285 997,292 990,283 982,292" fill="#F4F7FA" stroke="none"/>
+    <polygon points="1015,350 1075,245 1135,350" fill="#7D8B99"/>
+    <polygon points="1052,284 1075,245 1098,284 1085,292 1075,280 1064,292" fill="#F4F7FA" stroke="none"/>
+    <polygon points="1115,335 1165,260 1215,335" fill="#8C99A6"/>
+    <polygon points="1147,287 1165,260 1183,287 1173,294 1165,284 1156,294" fill="#F4F7FA" stroke="none"/>
+  </g>
+  <!-- Obsidian Eclipse Rift -->
+  <ellipse cx="1220" cy="215" rx="46" ry="26" fill="#463C4D" stroke="#A63A34" stroke-width="2" opacity="0.82"/>
+
+  <!-- MARITIME ROUTE ACROSS ESTRECHO DE LOS VIENTOS BLANCOS -->
+  <path d="M510 618 C610 632, 685 590, 792 558" fill="none" stroke="#8A3E36" stroke-width="3" stroke-dasharray="9 7"/>
+  <!-- Small Ship Icon -->
+  <g transform="translate(650, 594)">
+    <path d="M-16 4 L16 4 L10 12 L-10 12 Z" fill="#6E4E34" stroke="#241E19" stroke-width="1.5"/>
+    <path d="M0 4 L0 -16 L13 -4 Z" fill="#F5ECD7" stroke="#241E19" stroke-width="1.3"/>
+  </g>
+  <rect x="572" y="616" width="165" height="24" rx="4" fill="#EFE5D1" stroke="#8A6D33" stroke-width="1.2" opacity="0.92"/>
+  <text x="654" y="632" font-family="Georgia, serif" font-size="11.5" font-weight="bold" fill="#241E19" text-anchor="middle">Estrecho Vientos Blancos (Nv. 25+)</text>
+
+  <!-- ROADS REGION 1 -->
+  <g fill="none" stroke="#8C6E4A" stroke-width="2.2" stroke-dasharray="5 4">
+    <path d="M220 585 Q280 545 350 510"/>
+    <path d="M350 510 Q320 455 290 415"/>
+    <path d="M350 510 Q275 505 215 495"/>
+    <path d="M350 510 Q420 565 495 612"/>
+    <path d="M290 415 Q355 345 405 320"/>
+    <path d="M405 320 Q430 355 445 395"/>
+  </g>
+
+  <!-- ROADS REGION 2 -->
+  <g fill="none" stroke="#70543E" stroke-width="2.2" stroke-dasharray="5 4">
+    <path d="M800 555 Q865 565 925 585"/>
+    <path d="M925 585 Q990 540 1020 485"/>
+    <path d="M1020 485 Q1045 425 1045 385"/>
+    <path d="M1045 385 Q1115 380 1165 360"/>
+    <path d="M1165 360 Q1195 315 1190 270"/>
+    <path d="M1190 270 Q1208 245 1220 218"/>
+  </g>
+
+  <!-- LOCATIONS REGION 1 -->
+  <!-- Cities (Gold Star/Shield) -->
+  <g font-family="Georgia, serif" fill="#241E19">
+    <!-- Aurelión -->
+    <circle cx="350" cy="510" r="10" fill="#C4A259" stroke="#241E19" stroke-width="2"/>
+    <circle cx="350" cy="510" r="4" fill="#241E19"/>
+    <text x="350" y="537" font-size="13" font-weight="bold" text-anchor="middle">Ciudad de Aurelión</text>
+    <text x="350" y="551" font-size="10" fill="#52463A" text-anchor="middle">(Capital Gremial · Nv. 8-20)</text>
+
+    <!-- Puerto Brisalba -->
+    <circle cx="495" cy="612" r="9" fill="#C4A259" stroke="#241E19" stroke-width="2"/>
+    <circle cx="495" cy="612" r="3.5" fill="#241E19"/>
+    <text x="495" y="638" font-size="12.5" font-weight="bold" text-anchor="middle">Puerto Brisalba</text>
+    <text x="495" y="651" font-size="10" fill="#52463A" text-anchor="middle">(Faro y Muelles)</text>
+
+    <!-- Aldeas (Sepia Circles) -->
+    <circle cx="220" cy="585" r="7" fill="#EFE5D1" stroke="#241E19" stroke-width="2"/>
+    <text x="210" y="608" font-size="12" font-weight="bold" text-anchor="middle">Aldea Florceleste</text>
+    <text x="210" y="621" font-size="10" fill="#52463A" text-anchor="middle">(Inicio · Nv. 1-6)</text>
+
+    <circle cx="290" cy="415" r="7" fill="#EFE5D1" stroke="#241E19" stroke-width="2"/>
+    <text x="268" y="402" font-size="12" font-weight="bold" text-anchor="end">Aldea Roblegris</text>
+    <text x="268" y="415" font-size="10" fill="#52463A" text-anchor="end">(Bosque · Nv. 8-16)</text>
+
+    <circle cx="205" cy="495" r="7" fill="#EFE5D1" stroke="#241E19" stroke-width="2"/>
+    <text x="190" y="514" font-size="12" font-weight="bold" text-anchor="end">Aldea Piedrallana</text>
+    <text x="190" y="527" font-size="10" fill="#52463A" text-anchor="end">(Canteras · Nv. 15-24)</text>
+
+    <!-- Dungeon & Boss R1 -->
+    <polygon points="405,310 414,326 396,326" fill="#6E4C8A" stroke="#241E19" stroke-width="1.8"/>
+    <text x="405" y="302" font-size="11.5" font-weight="bold" fill="#4A2F63" text-anchor="middle">Bastión Musgoso (Maz. Nv. 20-28)</text>
+
+    <polygon points="445,388 455,405 445,422 435,405" fill="#B5423E" stroke="#241E19" stroke-width="1.8"/>
+    <text x="462" y="404" font-size="11.5" font-weight="bold" fill="#8A2A26">Lago Espejo</text>
+    <text x="462" y="417" font-size="10" fill="#8A2A26">(Jefe R1 · Nv. 30)</text>
+  </g>
+
+  <!-- LOCATIONS REGION 2 -->
+  <g font-family="Georgia, serif" fill="#241E19">
+    <!-- Aldea Ceniza Fría -->
+    <circle cx="800" cy="555" r="7" fill="#EFE5D1" stroke="#241E19" stroke-width="2"/>
+    <text x="800" y="580" font-size="12" font-weight="bold" text-anchor="middle">Aldea Ceniza Fría</text>
+    <text x="800" y="593" font-size="10" fill="#52463A" text-anchor="middle">(Paso Norte · Nv. 30-38)</text>
+
+    <!-- Ciudad Ocaso Áureo -->
+    <circle cx="925" cy="585" r="9.5" fill="#C4A259" stroke="#241E19" stroke-width="2"/>
+    <circle cx="925" cy="585" r="3.8" fill="#241E19"/>
+    <text x="935" y="611" font-size="13" font-weight="bold" text-anchor="middle">Ciudad Ocaso Áureo</text>
+    <text x="935" y="625" font-size="10" fill="#52463A" text-anchor="middle">(Cañón Otoñal · Nv. 32-42)</text>
+
+    <!-- Aldea Lumbrealba -->
+    <circle cx="1020" cy="485" r="7" fill="#EFE5D1" stroke="#241E19" stroke-width="2"/>
+    <text x="1035" y="489" font-size="12" font-weight="bold">Aldea Lumbrealba</text>
+    <text x="1035" y="502" font-size="10" fill="#52463A">(Aguas Termales · Nv. 38-48)</text>
+
+    <!-- Ciudadela Vaelkor -->
+    <circle cx="1045" cy="385" r="10.5" fill="#C4A259" stroke="#241E19" stroke-width="2"/>
+    <circle cx="1045" cy="385" r="4" fill="#241E19"/>
+    <text x="1030" y="370" font-size="13.5" font-weight="bold" text-anchor="end">Ciudadela de Vaelkor</text>
+    <text x="1030" y="384" font-size="10" fill="#52463A" text-anchor="end">(Bastión del Norte · Nv. 45-58)</text>
+
+    <!-- Aldea Umbravieja -->
+    <circle cx="1165" cy="360" r="7" fill="#EFE5D1" stroke="#241E19" stroke-width="2"/>
+    <text x="1180" y="364" font-size="12" font-weight="bold">Aldea Umbravieja</text>
+    <text x="1180" y="377" font-size="10" fill="#52463A">(Forjador Kaelen · Nv. 48-58)</text>
+
+    <!-- Catedral Hundida (Dungeon + Sub-Boss) -->
+    <polygon points="1190,260 1199,276 1181,276" fill="#6E4C8A" stroke="#241E19" stroke-width="1.8"/>
+    <text x="1175" y="255" font-size="11.5" font-weight="bold" fill="#4A2F63" text-anchor="end">Catedral del Eclipse (Sub-Jefe Nv. 58)</text>
+
+    <!-- Trono Ruina Boreal (Boss R2) -->
+    <polygon points="1220,198 1230,215 1220,232 1210,215" fill="#B5423E" stroke="#F5ECD7" stroke-width="2"/>
+    <text x="1220" y="185" font-size="12" font-weight="bold" fill="#781F1C" text-anchor="middle">Trono de la Ruina Boreal</text>
+    <text x="1220" y="198" font-size="10" fill="#781F1C" text-anchor="middle">(Jefe Final R2: Malakor · Nv. 65)</text>
+  </g>
+
+  <!-- REGION TITLES BANNERS -->
+  <g filter="url(#softShadow)">
+    <rect x="95" y="160" width="375" height="58" rx="4" fill="#EFE5D1" stroke="#C4A259" stroke-width="2.5"/>
+    <rect x="101" y="166" width="363" height="46" rx="2" fill="none" stroke="#8A6D33" stroke-width="1"/>
+    <text x="282" y="187" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#241E19" text-anchor="middle">REGIÓN 1 · VALENORA</text>
+    <text x="282" y="205" font-family="Georgia, serif" font-size="12" fill="#5C4D3C" text-anchor="middle">Tierras Centrales · Praderas, Abedules y Lagos (Nv. 1–30)</text>
+
+    <rect x="755" y="42" width="420" height="58" rx="4" fill="#EFE5D1" stroke="#C4A259" stroke-width="2.5"/>
+    <rect x="761" y="48" width="408" height="46" rx="2" fill="none" stroke="#8A6D33" stroke-width="1"/>
+    <text x="965" y="69" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#241E19" text-anchor="middle">REGIÓN 2 · DRAKENVAEL</text>
+    <text x="965" y="87" font-family="Georgia, serif" font-size="12" fill="#5C4D3C" text-anchor="middle">Marca Septentrional · Cañón Áureo, Escarcha y Eclipse (Nv. 30–65)</text>
+  </g>
+
+  <!-- ORNATE COMPASS ROSE -->
+  <g transform="translate(115, 745)" stroke="#241E19" stroke-width="1.3">
+    <circle cx="0" cy="0" r="42" fill="#EFE5D1" stroke="#C4A259" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#8A6D33" stroke-width="1"/>
+    <polygon points="0,-34 7,-7 0,0 -7,-7" fill="#B5423E"/>
+    <polygon points="0,34 7,7 0,0 -7,7" fill="#6E5B45"/>
+    <polygon points="-34,0 -7,-7 0,0 -7,7" fill="#C4A259"/>
+    <polygon points="34,0 7,-7 0,0 7,7" fill="#C4A259"/>
+    <circle cx="0" cy="0" r="4" fill="#EFE5D1"/>
+    <text x="0" y="-47" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#241E19" text-anchor="middle" stroke="none">N</text>
+  </g>
+
+  <!-- MAP LEGEND -->
+  <g transform="translate(970, 710)" filter="url(#softShadow)">
+    <rect width="380" height="105" rx="4" fill="#EFE5D1" stroke="#C4A259" stroke-width="2.2"/>
+    <text x="16" y="24" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#241E19">ATLAS DE AETHELIS — LEYENDA</text>
+    <line x1="14" y1="31" x2="364" y2="31" stroke="#C4A259" stroke-width="1"/>
+    <circle cx="24" cy="50" r="6" fill="#C4A259" stroke="#241E19" stroke-width="1.5"/>
+    <text x="38" y="54" font-family="sans-serif" font-size="11.5" fill="#241E19">Ciudad Principal (Forjas y Gremios)</text>
+    <circle cx="24" cy="72" r="5" fill="#EFE5D1" stroke="#241E19" stroke-width="1.5"/>
+    <text x="38" y="76" font-family="sans-serif" font-size="11.5" fill="#241E19">Aldea / Refugio</text>
+    <polygon points="224,44 231,56 217,56" fill="#6E4C8A" stroke="#241E19" stroke-width="1.3"/>
+    <text x="240" y="54" font-family="sans-serif" font-size="11.5" fill="#241E19">Mazmorra / Sub-Jefe</text>
+    <polygon points="224,64 231,73 224,82 217,73" fill="#B5423E" stroke="#241E19" stroke-width="1.3"/>
+    <text x="240" y="76" font-family="sans-serif" font-size="11.5" fill="#241E19">Jefe de Región</text>
+    <line x1="18" y1="92" x2="50" y2="92" stroke="#8A3E36" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <text x="58" y="96" font-family="sans-serif" font-size="11" fill="#4A3F35">Ruta Marítima / Piedra de Viaje entre Regiones</text>
+  </g>
+
+  <!-- OUTER ORNATE BRASS BORDER -->
+  <rect x="14" y="14" width="1372" height="822" fill="none" stroke="#8A6D33" stroke-width="4"/>
+  <rect x="22" y="22" width="1356" height="806" fill="none" stroke="#C4A259" stroke-width="1.5"/>
+</svg>

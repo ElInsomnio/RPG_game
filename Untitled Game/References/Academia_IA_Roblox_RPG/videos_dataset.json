@@ -1,0 +1,440 @@
+{
+  "dataset_name": "Academia IA - Roblox Action RPG Video Curriculum",
+  "total_resources": 49,
+  "categories": [
+    {
+      "id": "01_arquitectura_rpg_luau",
+      "name": "Arquitectura RPG Completa y Programación Luau",
+      "items": [
+        {
+          "title": "RPG Tutorial",
+          "channel": "GnomeCode",
+          "url": "https://www.youtube.com/playlist?list=PLtMUa6NlF10eTKSVlNrTiPRqiR87f-V1j",
+          "type": "playlist",
+          "length": "16 videos",
+          "ai_objectives": ["Modular RPG architecture", "Module loader pattern", "Core RPG loop"]
+        },
+        {
+          "title": "Roblox how to make an RPG game",
+          "channel": "SushiMaster",
+          "url": "https://www.youtube.com/playlist?list=PLam4UCb4VtQALjuzaHmuC8CNuKv2Uz9oi",
+          "type": "playlist",
+          "length": "11 videos",
+          "ai_objectives": ["Class systems", "Equipment slots", "Playable RPG progression"]
+        },
+        {
+          "title": "Roblox Studio Inventory 2024 Tutorial",
+          "channel": "Knineteen19",
+          "url": "https://www.youtube.com/playlist?list=PLA-sC7NcRycg2mK3_rBLSDHphIwpjEsaP",
+          "type": "playlist",
+          "length": "9 lessons",
+          "ai_objectives": ["Modern inventory architecture", "Janitor memory cleanup", "Signal decoupled events"]
+        },
+        {
+          "title": "Roblox Beginners Scripting Tutorial Guide (2025)",
+          "channel": "BrawlDev",
+          "url": "https://www.youtube.com/playlist?list=PLQ1Qd31Hmi3W_CGDzYOp7enyHlOuO3MtC",
+          "type": "playlist",
+          "length": "18 videos",
+          "ai_objectives": ["Modern Luau best practices", "Task library", "Avoiding deprecated Roblox APIs"]
+        },
+        {
+          "title": "Conceptos básicos del módulo DataStore de Suphi - Tutorial de scripting en Roblox",
+          "channel": "Suphi Kaner",
+          "url": "https://www.youtube.com/watch?v=UAdE8-AfuMo",
+          "type": "video",
+          "length": "1:18:59",
+          "ai_objectives": ["Reliable DataStore architecture", "Error handling and caching", "Safe persistence"]
+        },
+        {
+          "title": "How to Save Player Data using Profile Store! Roblox Development",
+          "channel": "MonzterDEV",
+          "url": "https://www.youtube.com/watch?v=evBhoqeYegQ",
+          "type": "video",
+          "length": "20:00",
+          "ai_objectives": ["ProfileStore integration", "Session locking", "Anti-duplication data saving"]
+        },
+        {
+          "title": "Luau Roblox Scripting Tutorial Series.",
+          "channel": "Soyer Nova",
+          "url": "https://www.youtube.com/playlist?list=PL3N2tL49qgVE1LuAX9_PdyBu8FRN24sQz",
+          "type": "playlist",
+          "length": "37 videos",
+          "ai_objectives": ["Dot Product directional math", "RunService Heartbeat/RenderStepped", "Clean Luau engineering"]
+        }
+      ]
+    },
+    {
+      "id": "02_sistema_combate_fluido",
+      "name": "Sistema de Combate Fluido (M1, Parry, Hitboxes, Estados)",
+      "items": [
+        {
+          "title": "No crees tu sistema de combate sin ver esto antes",
+          "channel": "ArTheDev",
+          "url": "https://www.youtube.com/watch?v=Aoc9HkGHu_8",
+          "type": "video",
+          "length": "6:02",
+          "ai_objectives": ["Combat architecture pitfalls", "Responsiveness design", "Client-server latency strategy"]
+        },
+        {
+          "title": "Cómo crear correctamente hitboxes | Roblox Studio",
+          "channel": "Ludius",
+          "url": "https://www.youtube.com/watch?v=gmz904QpfxU",
+          "type": "video",
+          "length": "6:16",
+          "ai_objectives": ["Spatial query hitboxes", "OverlapParams", "Replacing buggy .Touched events"]
+        },
+        {
+          "title": "Tutorial del sistema de combate avanzado en Roblox - Parte 1",
+          "channel": "Ampro",
+          "url": "https://www.youtube.com/watch?v=CG_kfH4QJ7w",
+          "type": "video",
+          "length": "21:00",
+          "ai_objectives": ["5-hit M1 combos", "Air launchers / uptilts", "Combo timing and resets"]
+        },
+        {
+          "title": "Combat System Tutorial (Roblox Studio)",
+          "channel": "Senko",
+          "url": "https://www.youtube.com/playlist?list=PL4CHT4GnImNgLJiE5Z7WREYQGlJTKISjU",
+          "type": "playlist",
+          "length": "14 videos",
+          "ai_objectives": ["Modular combat ModuleScripts", "Service separation", "Scalable weapon framework"]
+        },
+        {
+          "title": "Roblox How To Make A Combat System (REWORKED)",
+          "channel": "SushiMaster",
+          "url": "https://www.youtube.com/playlist?list=PLam4UCb4VtQD4S166Y8hRA8L7BDoXWStt",
+          "type": "playlist",
+          "length": "9 videos",
+          "ai_objectives": ["Blocking and guard states", "Combat FSM transitions", "Stun state management"]
+        },
+        {
+          "title": "Combat System Tutorials",
+          "channel": "Liam 🌈",
+          "url": "https://www.youtube.com/playlist?list=PL172DVXnGg6UkDeNSm65hphjnidt3zFe7",
+          "type": "playlist",
+          "length": "44 videos",
+          "ai_objectives": ["Weapon equipping/Motor6D", "Raycast hitboxes", "Full melee progression"]
+        },
+        {
+          "title": "Cómo crear un sistema de combate en Roblox Studio [TUTORIAL PARA PRINCIPIANTES]",
+          "channel": "VuukStudios",
+          "url": "https://www.youtube.com/watch?v=Ht6ZfibXpDs",
+          "type": "video",
+          "length": "32:50",
+          "ai_objectives": ["End-to-end combat prototype", "Animation + hitbox + VFX sync"]
+        }
+      ]
+    },
+    {
+      "id": "03_modelado_3d_blender",
+      "name": "Modelado 3D en Blender para Roblox RPG",
+      "items": [
+        {
+          "title": "Cómo crear personajes low poly estilizados en Blender",
+          "channel": "lacruzo",
+          "url": "https://www.youtube.com/watch?v=-XYryP_GU8o",
+          "type": "video",
+          "length": "23:46",
+          "ai_objectives": ["Stylized low-poly character modeling", "UV unwrapping", "Hand-painted texturing"]
+        },
+        {
+          "title": "LEARN LOW POLY Character Modeling - Blender 3.5 Full Course - Model | Rig | Animate | Clone | Export",
+          "channel": "Imphenzia",
+          "url": "https://www.youtube.com/watch?v=PTWV67qUX2k",
+          "type": "video",
+          "length": "2:00:46",
+          "ai_objectives": ["Full modeling-to-export pipeline", "UV color palettes", "IK rigging and armor"]
+        },
+        {
+          "title": "Full Blender Character Modeling Tutorial Series",
+          "channel": "Crashsune Academy",
+          "url": "https://www.youtube.com/playlist?list=PLcaQc6eQjXCxWXmn5jxE_GTOft9ZxChu1",
+          "type": "playlist",
+          "length": "14 videos",
+          "ai_objectives": ["Clean deformation topology", "Stylized anatomy proportions"]
+        },
+        {
+          "title": "Creating a 3D character in Blender - Rigging & Weight Painting Tutorial",
+          "channel": "sorry stacy",
+          "url": "https://www.youtube.com/watch?v=kssTxoyd_C8",
+          "type": "video",
+          "length": "24:00",
+          "ai_objectives": ["Weight painting", "IK/FK constraints", "Damped track secondary cloth motion"]
+        },
+        {
+          "title": "How To Make ANY Sword In 8 Minutes | Blender Tutorial",
+          "channel": "mojoGameDev",
+          "url": "https://www.youtube.com/watch?v=vq8S_0p_tZU",
+          "type": "video",
+          "length": "10:55",
+          "ai_objectives": ["Repeatable RPG sword modeling", "Strong weapon silhouettes"]
+        },
+        {
+          "title": "Cómo hacer una espada en 10 minutos | Blender",
+          "channel": "Kingkade 3D",
+          "url": "https://www.youtube.com/watch?v=stPP7zdKya0",
+          "type": "video",
+          "length": "10:49",
+          "ai_objectives": ["Clean bevels and shading", "Low-to-mid-poly RPG weapons"]
+        },
+        {
+          "title": "How to Rig a Roblox Character In Blender",
+          "channel": "Johny 3d",
+          "url": "https://www.youtube.com/watch?v=Efa7QSpIIjM",
+          "type": "video",
+          "length": "3:25",
+          "ai_objectives": ["Roblox-compatible Blender rigging", "Bone naming and hierarchy"]
+        }
+      ]
+    },
+    {
+      "id": "04_ui_unica_artesanal",
+      "name": "UI Única y Artesanal (No Genérica / No Estética IA)",
+      "items": [
+        {
+          "title": "The Power of Video Game HUDs",
+          "channel": "Game Maker's Toolkit",
+          "url": "https://www.youtube.com/watch?v=4Bv45aPMGyI",
+          "type": "video",
+          "length": "16:30",
+          "ai_objectives": ["Diegetic and thematic HUD design", "Visual hierarchy", "Minimal screen clutter"]
+        },
+        {
+          "title": "Can I fix Zelda's UI using Unity?",
+          "channel": "Game Maker's Toolkit",
+          "url": "https://www.youtube.com/watch?v=e4vsgC41bYg",
+          "type": "video",
+          "length": "24:00",
+          "ai_objectives": ["RPG inventory UX", "Reducing menu friction", "Navigation clarity"]
+        },
+        {
+          "title": "El mejor tutorial de interfaces estilo caricatura en Roblox (con Figma)",
+          "channel": "Kek",
+          "url": "https://www.youtube.com/watch?v=z16zs2v-FNI",
+          "type": "video",
+          "length": "41:54",
+          "ai_objectives": ["Handcrafted Figma Roblox UI", "Custom frames, strokes, inner shadows and textures"]
+        },
+        {
+          "title": "How to create Roblox Guis using Figma!",
+          "channel": "MonzterDEV",
+          "url": "https://www.youtube.com/watch?v=_UfFmap5cow",
+          "type": "video",
+          "length": "22:08",
+          "ai_objectives": ["Figma-to-Roblox export workflow", "Responsive scaling across devices"]
+        },
+        {
+          "title": "Game UI Tutorial - Make a Game Icon without Painting on Photoshop | Path & Shape",
+          "channel": "WOO Visual Art",
+          "url": "https://www.youtube.com/watch?v=R32QxeoBNKU",
+          "type": "video",
+          "length": "14:07",
+          "ai_objectives": ["Cohesive fantasy RPG icon crafting", "Shape-layer shading and bevels"]
+        },
+        {
+          "title": "Roblox GUI Scripting Tutorial #5 - Tweening GUI (Beginner to Pro 2020)",
+          "channel": "TheDevKing",
+          "url": "https://www.youtube.com/watch?v=W-vzIohhWr4",
+          "type": "video",
+          "length": "16:07",
+          "ai_objectives": ["TweenService UI motion", "Smooth menu transitions and bar animations"]
+        },
+        {
+          "title": "Make Your Roblox UI Buttons SUPER Smooth in 8 Minutes!",
+          "channel": "PineappleDev",
+          "url": "https://www.youtube.com/watch?v=2z4rebjBnQA",
+          "type": "video",
+          "length": "8:35",
+          "ai_objectives": ["Tactile button micro-interactions", "Hover/click juice and responsiveness"]
+        }
+      ]
+    },
+    {
+      "id": "05_vfx_efectos_visuales",
+      "name": "VFX y Efectos Visuales",
+      "items": [
+        {
+          "title": "Complete Beginner’s Guide to VFX in Roblox Studio",
+          "channel": "Tomiasz",
+          "url": "https://www.youtube.com/watch?v=RdUMXGgEWxA",
+          "type": "video",
+          "length": "26:39",
+          "ai_objectives": ["ParticleEmitter mastery", "Beams and Trails", "Layered VFX composition"]
+        },
+        {
+          "title": "TUTORIAL DE EMISOR DE PARTÍCULAS (JJS)",
+          "channel": "jjsmonkeyman",
+          "url": "https://www.youtube.com/watch?v=RWLAFmj6bCk",
+          "type": "video",
+          "length": "12:12",
+          "ai_objectives": ["Particle orientation modes", "Flipbook sprite sheet animation", "Combat impact timing"]
+        },
+        {
+          "title": "Tutorial de efectos visuales de Roblox",
+          "channel": "Jam Pro",
+          "url": "https://www.youtube.com/watch?v=exWx1kYy0P0",
+          "type": "video",
+          "length": "9:32",
+          "ai_objectives": ["Clean combat/magic particle workflows", "Synchronized emission timing"]
+        },
+        {
+          "title": "how to make mesh flipbook roblox vfx",
+          "channel": "ghxstying",
+          "url": "https://www.youtube.com/watch?v=ziwM2R2njeA",
+          "type": "video",
+          "length": "36:24",
+          "ai_objectives": ["3D mesh flipbook authoring", "Volumetric anime slashes and shockwaves"]
+        },
+        {
+          "title": "Roblox 3D Mesh VFX Guide - Tornado !",
+          "channel": "DazMuky",
+          "url": "https://www.youtube.com/watch?v=Ro7cra2v6Yw",
+          "type": "video",
+          "length": "26:50",
+          "ai_objectives": ["Blender-to-Roblox 3D VFX meshes", "UV mapping for energy effects"]
+        },
+        {
+          "title": "Best VFX Tutorials!!! (Blender & Roblox)",
+          "channel": "BlenderBuilder",
+          "url": "https://www.youtube.com/playlist?list=PLPYM7koeAzDRqywqfs0Nu1jJ8nwFyMScB",
+          "type": "playlist",
+          "length": "6 videos",
+          "ai_objectives": ["Anime particles", "Blender custom spell meshes"]
+        },
+        {
+          "title": "Vfx Tutorial | roblox studio",
+          "channel": "Bazz",
+          "url": "https://www.youtube.com/playlist?list=PLdAAXiohmg8y0tJE2v2tCKr4UvOlX2dES",
+          "type": "playlist",
+          "length": "6 videos",
+          "ai_objectives": ["Multi-layer VFX assembly", "Core + sparks + shockwave + smoke"]
+        }
+      ]
+    },
+    {
+      "id": "06_animaciones_y_game_feel",
+      "name": "Animaciones y Game Feel (Blender, Moon Animator, Hitstop)",
+      "items": [
+        {
+          "title": "Roblox Animation in Blender: Full Beginner Guide [2026]",
+          "channel": "Nisky",
+          "url": "https://www.youtube.com/watch?v=eg6COxaPCyo",
+          "type": "video",
+          "length": "7:46",
+          "ai_objectives": ["Modern Blender-Roblox animation pipeline", "Rig export/import addons"]
+        },
+        {
+          "title": "How to make an Attack Animation in 4 Minutes [Roblox Blender Tutorial]",
+          "channel": "distovi",
+          "url": "https://www.youtube.com/watch?v=bzS9B3-iVH0",
+          "type": "video",
+          "length": "3:51",
+          "ai_objectives": ["Key combat attack poses", "Clear silhouettes and swing arcs"]
+        },
+        {
+          "title": "How to make PUNCH animations in ROBLOX STUDIO! [Moon Animator Tutorial]",
+          "channel": "MonkeyDev",
+          "url": "https://www.youtube.com/watch?v=WZyvOpIiaYE",
+          "type": "video",
+          "length": "8:53",
+          "ai_objectives": ["Snappy Moon Animator easing", "Punch impact timing in Studio"]
+        },
+        {
+          "title": "Expert Roblox Blender/Moon Punch Animation tutorial",
+          "channel": "Nate.Animations",
+          "url": "https://www.youtube.com/watch?v=xkHILCmgbig",
+          "type": "video",
+          "length": "16:00",
+          "ai_objectives": ["Anticipation and weight transfer", "Torso/hip rotation", "Follow-through polish"]
+        },
+        {
+          "title": "Moon Animator Tutorial's",
+          "channel": "DeadlineVolt",
+          "url": "https://www.youtube.com/playlist?list=PLtNxMlkj3jueioWviIhqJ507294cPCkgQ",
+          "type": "playlist",
+          "length": "77 videos",
+          "ai_objectives": ["Locomotion cycles", "Effect animation", "Camera work in Moon Animator"]
+        },
+        {
+          "title": "Eight Hit Stop Techniques [Design Specifics]",
+          "channel": "Masahiro Sakurai on Creating Games",
+          "url": "https://www.youtube.com/watch?v=tycbMSjDDLg",
+          "type": "video",
+          "length": "5:32",
+          "ai_objectives": ["8 professional hitstop techniques", "Impact weight calibration"]
+        },
+        {
+          "title": "A.B.I.torial: What Is Hitstop?",
+          "channel": "SugarPunch",
+          "url": "https://www.youtube.com/watch?v=s4HKw7Hqqd0",
+          "type": "video",
+          "length": "7:07",
+          "ai_objectives": ["Freeze-frame game feel theory", "Balancing hitstop duration with combat flow"]
+        }
+      ]
+    },
+    {
+      "id": "07_mundos_iluminacion_optimizacion",
+      "name": "Mundos Estilizados, Iluminación y Optimización",
+      "items": [
+        {
+          "title": "Roblox Studio - Building Tutorial | Environmental Art",
+          "channel": "BONES",
+          "url": "https://www.youtube.com/watch?v=-DoOf32pkPo",
+          "type": "video",
+          "length": "35:00",
+          "ai_objectives": ["Greyboxing", "Environmental composition", "Foliage and rock storytelling"]
+        },
+        {
+          "title": "El tutorial estilizado DEFINITIVO para ROBLOX Studio",
+          "channel": "DatBoiEle",
+          "url": "https://www.youtube.com/watch?v=YG-IZoKAaQI",
+          "type": "video",
+          "length": "12:27",
+          "ai_objectives": ["Stylized anime aesthetic in Roblox", "Cohesive materials and palette"]
+        },
+        {
+          "title": "The EASIEST Guide to Making Amazing Terrain (Roblox Studio)",
+          "channel": "SmartyRBX",
+          "url": "https://www.youtube.com/watch?v=CippiATeZ54",
+          "type": "video",
+          "length": "7:17",
+          "ai_objectives": ["Terrain sculpting", "Biome blending", "Custom terrain material colors"]
+        },
+        {
+          "title": "How I Do Lighting & Atmosphere in Roblox",
+          "channel": "RingWorld Studio",
+          "url": "https://www.youtube.com/watch?v=UlvSrWHESwA",
+          "type": "video",
+          "length": "12:15",
+          "ai_objectives": ["Lighting and Atmosphere tuning", "Atmospheric depth and mood"]
+        },
+        {
+          "title": "MASTER Roblox Lighting With This Video",
+          "channel": "Ice Guy",
+          "url": "https://www.youtube.com/watch?v=j2ZhZv_L38M",
+          "type": "video",
+          "length": "34:00",
+          "ai_objectives": ["Exterior, interior/dungeon and stylized lighting mastery"]
+        },
+        {
+          "title": "Your Roblox Game LAGS (and how to fix it)",
+          "channel": "Crusherfire",
+          "url": "https://www.youtube.com/watch?v=YWyJHwynM1M",
+          "type": "video",
+          "length": "39:02",
+          "ai_objectives": ["Draw calls and occlusion culling", "StreamingEnabled", "Humanoid cost and BulkMoveTo"]
+        },
+        {
+          "title": "Cómo optimizar el rendimiento en Roblox",
+          "channel": "Roblox Creators",
+          "url": "https://www.youtube.com/watch?v=VDO_amtWfDw",
+          "type": "video",
+          "length": "9:58",
+          "ai_objectives": ["Official profiling workflow", "CollisionFidelity/RenderFidelity", "Mobile CPU optimization"]
+        }
+      ]
+    }
+  ]
+}

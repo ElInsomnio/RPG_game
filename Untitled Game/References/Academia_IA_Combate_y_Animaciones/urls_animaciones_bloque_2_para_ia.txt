@@ -1,0 +1,64 @@
+# ==============================================================================
+# ACADEMIA IA - ANIMACIONES BLOQUE 2 (44 ENLACES DIRECTOS VERIFICADOS - SIN DUPLICADOS)
+# Especializacion: Armas Pesadas, Magia, Rigs Custom, IKControl/Procedural, Camaras y Luau
+# ==============================================================================
+
+# --- 3.1 ARMAS PESADAS, ESPADONES, GUADANAS, LANZAS Y DOS MANOS (6) ---
+https://www.youtube.com/watch?v=LNAEFV_X4aU
+https://www.youtube.com/watch?v=PnM_owhbhb0
+https://www.youtube.com/watch?v=ZYKAMCZq2UI
+https://www.youtube.com/watch?v=sBNDzqO8ZT8
+https://www.youtube.com/watch?v=0wD04pZtedk
+https://www.youtube.com/watch?v=fEx7pJunN84
+
+# --- 3.2 MAGIA, BACULOS, ORBES CATALIZADORES Y MOVIMIENTOS ANIME (5) ---
+https://www.youtube.com/watch?v=2J5n4xqUf3s
+https://www.youtube.com/watch?v=3_TB6R_FeDE
+https://www.youtube.com/watch?v=pS6UkQJYvKI
+https://www.youtube.com/watch?v=5hp9H0t1gP4
+https://www.youtube.com/watch?v=-OXt8Cmt0Jc
+
+# --- 3.3 SALTOS, ATERRIZAJES Y TRANSICIONES DE MOVILIDAD (3) ---
+https://www.youtube.com/watch?v=5K-Md7m3kQw
+https://www.youtube.com/watch?v=UEU7EPmpoJA
+https://www.youtube.com/watch?v=VvTEovuTCgA
+
+# --- 3.4 RIGS PERSONALIZADOS, MONSTRUOS, CUADRUPEDOS Y JEFES (6) ---
+https://www.youtube.com/watch?v=PxJVmfZXWj8
+https://www.youtube.com/watch?v=pvzAeZ7sess
+https://www.youtube.com/watch?v=ZPviBfpPloE
+https://www.youtube.com/watch?v=Wcd2xUdTvNg
+https://www.youtube.com/watch?v=x7mb93MN_bg
+https://www.youtube.com/watch?v=fzaSRNTbJX8
+
+# --- 3.5 ANIMACION PROCEDURAL E IKCONTROL EN LUAU (6) ---
+https://www.youtube.com/watch?v=iWRlgOw8fW4
+https://www.youtube.com/watch?v=8fV-XOOj6O4
+https://www.youtube.com/watch?v=LeMQfVy-YC8
+https://www.youtube.com/watch?v=DPpAsjUr278
+https://www.youtube.com/watch?v=aP_VzBxrPOA
+https://www.youtube.com/watch?v=mdXRnNb0S6o
+
+# --- 3.6 CAMARAS ANIMADAS, CUTSCENES DE JEFES Y FINISHERS DE 2 RIGS (6) ---
+https://www.youtube.com/watch?v=0s6QCAIEY8A
+https://www.youtube.com/watch?v=Iw9kzUc6R0M
+https://www.youtube.com/watch?v=3DMoT3AARqE
+https://www.youtube.com/watch?v=APfRtdLkcYc
+https://www.youtube.com/watch?v=HhJxk4Fzneg
+https://www.youtube.com/watch?v=BrqFa_6diJc
+
+# --- 3.7 PRINCIPIOS DE ANIMACION: PESO, ARCOS, FOLLOW-THROUGH Y CAPAS/CABELLO (6) ---
+https://www.youtube.com/watch?v=uDqjIdI4bF4
+https://www.youtube.com/watch?v=QqBxR1QuemQ
+https://www.youtube.com/watch?v=5QAdQwCRbBM
+https://www.youtube.com/watch?v=GHf8ie4Nq9Y
+https://www.youtube.com/watch?v=vVg9fM0I2bA
+https://www.youtube.com/watch?v=dDJNzCtp3bg
+
+# --- 3.8 SCRIPTING AVANZADO DE ANIMACIONES EN LUAU (6) ---
+https://www.youtube.com/watch?v=zSK7bOoxuig
+https://www.youtube.com/watch?v=0295ALTs538
+https://www.youtube.com/watch?v=sr34MYv35XU
+https://www.youtube.com/watch?v=Rm0rGajT5e4
+https://www.youtube.com/watch?v=43NfSyx7Fcw
+https://www.youtube.com/watch?v=fAQXqkmXt_Y

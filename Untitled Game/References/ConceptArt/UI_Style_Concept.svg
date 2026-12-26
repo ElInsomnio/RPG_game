@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 850" width="1400" height="850">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8EB4C8"/>
+      <stop offset="55%" stop-color="#C9DFD8"/>
+      <stop offset="100%" stop-color="#8FA876"/>
+    </linearGradient>
+    <linearGradient id="parch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4ECDA"/>
+      <stop offset="100%" stop-color="#E3D4B8"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1E1813" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Simulated Scenic Fantasy Viewport Background -->
+  <rect width="1400" height="850" fill="url(#sky)"/>
+  <path d="M0 540 Q320 450 680 515 T1400 475 L1400 850 L0 850 Z" fill="#7D9967" opacity="0.85"/>
+  <path d="M0 640 Q420 560 880 620 T1400 580 L1400 850 L0 850 Z" fill="#5D784B" opacity="0.9"/>
+
+  <!-- TOP CENTER: SUBTLE REGION BANNER -->
+  <g transform="translate(465, 36)" filter="url(#sh)">
+    <rect width="470" height="58" rx="3" fill="#23272E" fill-opacity="0.86" stroke="#C4A259" stroke-width="2"/>
+    <line x1="20" y1="10" x2="450" y2="10" stroke="#C4A259" stroke-width="0.8" opacity="0.6"/>
+    <line x1="20" y1="48" x2="450" y2="48" stroke="#C4A259" stroke-width="0.8" opacity="0.6"/>
+    <text x="235" y="30" font-family="Georgia, serif" font-size="18" fill="#EFE5D1" text-anchor="middle" letter-spacing="2">CIUDAD DE AURELIÓN</text>
+    <text x="235" y="44" font-family="sans-serif" font-size="11" fill="#C4A259" text-anchor="middle" letter-spacing="1.5">TIERRAS CENTRALES DE VALENORA</text>
+  </g>
+
+  <!-- RIGHT PANEL: OPEN GRIMOIRE / WEAPON INSPECTOR (WARM PARCHMENT) -->
+  <g transform="translate(760, 128)" filter="url(#sh)">
+    <!-- Leather cover border -->
+    <rect width="590" height="545" rx="8" fill="#463529" stroke="#241E19" stroke-width="3"/>
+    <!-- Parchment pages -->
+    <rect x="14" y="14" width="562" height="517" rx="4" fill="url(#parch)" stroke="#C4A259" stroke-width="2"/>
+    <rect x="22" y="22" width="546" height="501" rx="2" fill="none" stroke="#8A6D33" stroke-width="1" stroke-dasharray="6 3"/>
+
+    <!-- Header -->
+    <text x="44" y="58" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#241E19">GRIMORIO DE ARSENAL</text>
+    <text x="44" y="78" font-family="sans-serif" font-size="12" fill="#6A5A49">Estética Artesanal · Pergamino, Tinta Sepia y Latón 9-Slice (Cero Neón IA)</text>
+    <line x1="40" y1="90" x2="550" y2="90" stroke="#C4A259" stroke-width="1.6"/>
+
+    <!-- Tabs -->
+    <g font-family="Georgia, serif" font-size="12" font-weight="bold">
+      <rect x="40" y="102" width="110" height="28" rx="3" fill="#241E19"/>
+      <text x="95" y="120" fill="#EFE5D1" text-anchor="middle">ARMAS (50)</text>
+      <rect x="158" y="102" width="110" height="28" rx="3" fill="#DFCFAE" stroke="#8A6D33"/>
+      <text x="213" y="120" fill="#4A3F35" text-anchor="middle">CLASE / NIVEL</text>
+      <rect x="276" y="102" width="110" height="28" rx="3" fill="#DFCFAE" stroke="#8A6D33"/>
+      <text x="331" y="120" fill="#4A3F35" text-anchor="middle">FORJA / MAPA</text>
+      <rect x="394" y="102" width="110" height="28" rx="3" fill="#DFCFAE" stroke="#8A6D33"/>
+      <text x="449" y="120" fill="#4A3F35" text-anchor="middle">RAZA</text>
+    </g>
+
+    <!-- Featured Weapon Card Inside Grimoire -->
+    <rect x="40" y="146" width="510" height="260" rx="4" fill="#F8F2E6" stroke="#C4A259" stroke-width="1.8"/>
+    <rect x="56" y="162" width="170" height="170" rx="4" fill="#23272E" stroke="#C4A259" stroke-width="1.8"/>
+    <!-- Stylized Scythe Silhouette Preview -->
+    <g transform="translate(140, 248) rotate(-32)">
+      <rect x="-3" y="-68" width="6" height="136" fill="#7D6249" stroke="#241E19" stroke-width="1"/>
+      <path d="M0 -60 C46 -64, 68 -26, 48 6 C46 -22, 26 -38, 0 -42 Z" fill="#DCE6EE" stroke="#8BB8D9" stroke-width="2"/>
+      <circle cx="0" cy="-52" r="6" fill="#C4A259" stroke="#241E19"/>
+    </g>
+
+    <!-- Weapon Info -->
+    <rect x="242" y="162" width="90" height="22" rx="3" fill="#6E4C8A"/>
+    <text x="287" y="177" font-family="sans-serif" font-size="11" font-weight="bold" fill="#F8F2E6" text-anchor="middle">ÉPICA · MELEE</text>
+    <text x="242" y="208" font-family="Georgia, serif" font-size="19" font-weight="bold" fill="#241E19">Guadaña de la Luna Helada</text>
+    <text x="242" y="228" font-family="sans-serif" font-size="12" fill="#5A4D40">Maestría 40/50 · Región 2 (Catedral del Eclipse)</text>
+
+    <!-- Skills Z & X Preview -->
+    <rect x="242" y="242" width="292" height="54" rx="3" fill="#EFE5D1" stroke="#C4A259"/>
+    <circle cx="268" cy="269" r="16" fill="#23272E" stroke="#C4A259" stroke-width="1.5"/>
+    <text x="268" y="274" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#EFE5D1" text-anchor="middle">Z</text>
+    <text x="294" y="264" font-family="Georgia, serif" font-size="12.5" font-weight="bold" fill="#241E19">Media Luna Gélida</text>
+    <text x="294" y="281" font-family="sans-serif" font-size="10.5" fill="#4A3F35">25 Stamina · CD 8s · Onda cortante de escarcha</text>
+
+    <rect x="242" y="304" width="292" height="54" rx="3" fill="#EFE5D1" stroke="#C4A259"/>
+    <circle cx="268" cy="331" r="16" fill="#23272E" stroke="#C4A259" stroke-width="1.5"/>
+    <text x="268" y="336" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#EFE5D1" text-anchor="middle">X</text>
+    <text x="294" y="326" font-family="Georgia, serif" font-size="12.5" font-weight="bold" fill="#241E19">Vals de la Segadora</text>
+    <text x="294" y="343" font-family="sans-serif" font-size="10.5" fill="#4A3F35">36 Stamina · CD 16s · Giro + pilar cristalino</text>
+
+    <!-- Official Palette Swatches -->
+    <text x="44" y="438" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#241E19">PALETA OFICIAL ANTI-"UI DE IA"</text>
+    <g transform="translate(44, 450)" font-family="monospace" font-size="10.5" fill="#241E19">
+      <rect x="0" y="0" width="76" height="34" rx="3" fill="#EFE5D1" stroke="#241E19"/><text x="38" y="48" text-anchor="middle">#EFE5D1</text>
+      <rect x="86" y="0" width="76" height="34" rx="3" fill="#241E19" stroke="#241E19"/><text x="124" y="48" text-anchor="middle">#241E19</text>
+      <rect x="172" y="0" width="76" height="34" rx="3" fill="#C4A259" stroke="#241E19"/><text x="210" y="48" text-anchor="middle">#C4A259</text>
+      <rect x="258" y="0" width="76" height="34" rx="3" fill="#23272E" stroke="#241E19"/><text x="296" y="48" text-anchor="middle">#23272E</text>
+      <rect x="344" y="0" width="76" height="34" rx="3" fill="#B5423E" stroke="#241E19"/><text x="382" y="48" text-anchor="middle">#B5423E</text>
+      <rect x="430" y="0" width="76" height="34" rx="3" fill="#3E78A8" stroke="#241E19"/><text x="468" y="48" text-anchor="middle">#3E78A8</text>
+    </g>
+  </g>
+
+  <!-- BOTTOM-LEFT: COMPACT COMBAT HUD (HP + LAG BAR, MANA, POSTURE) -->
+  <g transform="translate(42, 685)" filter="url(#sh)">
+    <rect width="380" height="122" rx="5" fill="#23272E" fill-opacity="0.9" stroke="#C4A259" stroke-width="2.2"/>
+    <!-- Portrait Medallion -->
+    <circle cx="52" cy="61" r="36" fill="#EFE5D1" stroke="#C4A259" stroke-width="3"/>
+    <text x="52" y="56" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#241E19" text-anchor="middle">ELFO</text>
+    <text x="52" y="72" font-family="sans-serif" font-size="11" font-weight="bold" fill="#8A6D33" text-anchor="middle">Nv. 46</text>
+
+    <!-- HP Bar with Cream Lag Bar -->
+    <text x="102" y="30" font-family="sans-serif" font-size="11" fill="#EFE5D1">VIDA  1,420 / 1,800</text>
+    <rect x="102" y="36" width="254" height="16" rx="2" fill="#171A1F" stroke="#8A6D33"/>
+    <rect x="104" y="38" width="218" height="12" rx="1" fill="#F0D6A8"/> <!-- Lag bar -->
+    <rect x="104" y="38" width="194" height="12" rx="1" fill="#B5423E"/> <!-- Current HP -->
+
+    <!-- Mana Bar -->
+    <text x="102" y="68" font-family="sans-serif" font-size="11" fill="#EFE5D1">MANÁ  620 / 800</text>
+    <rect x="102" y="73" width="254" height="13" rx="2" fill="#171A1F" stroke="#8A6D33"/>
+    <rect x="104" y="75" width="195" height="9" rx="1" fill="#3E78A8"/>
+
+    <!-- Posture / Stamina Bar -->
+    <text x="102" y="102" font-family="sans-serif" font-size="10.5" fill="#EFE5D1">POSTURA / STAMINA</text>
+    <rect x="218" y="92" width="138" height="11" rx="2" fill="#171A1F" stroke="#8A6D33"/>
+    <rect x="220" y="94" width="110" height="7" rx="1" fill="#C9A449"/>
+  </g>
+
+  <!-- BOTTOM-CENTER: ACTION HOTBAR (MELEE / MAGIC + Z / X SKILLS) -->
+  <g transform="translate(475, 705)" filter="url(#sh)">
+    <rect width="450" height="100" rx="5" fill="#23272E" fill-opacity="0.9" stroke="#C4A259" stroke-width="2.2"/>
+    <!-- Slot 1: Melee -->
+    <rect x="18" y="16" width="68" height="68" rx="4" fill="#353B45" stroke="#C4A259" stroke-width="2"/>
+    <text x="24" y="30" font-family="sans-serif" font-size="10" fill="#C4A259">1</text>
+    <text x="52" y="56" font-family="Georgia, serif" font-size="11" fill="#EFE5D1" text-anchor="middle">MELEE</text>
+    <text x="52" y="74" font-family="sans-serif" font-size="9" fill="#C4A259" text-anchor="middle">ACTIVA</text>
+
+    <!-- Slot 2: Magic -->
+    <rect x="98" y="16" width="68" height="68" rx="4" fill="#1B1F24" stroke="#7A6538" stroke-width="1.5"/>
+    <text x="104" y="30" font-family="sans-serif" font-size="10" fill="#A09070">2</text>
+    <text x="132" y="56" font-family="Georgia, serif" font-size="11" fill="#B8B0A0" text-anchor="middle">MAGIA</text>
+
+    <line x1="184" y1="18" x2="184" y2="82" stroke="#C4A259" stroke-width="1" opacity="0.5"/>
+
+    <!-- Skill Z -->
+    <circle cx="242" cy="50" r="34" fill="#2E3642" stroke="#C4A259" stroke-width="2.6"/>
+    <text x="242" y="45" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#EFE5D1" text-anchor="middle">Z</text>
+    <text x="242" y="64" font-family="sans-serif" font-size="9.5" fill="#C4A259" text-anchor="middle">LISTA</text>
+
+    <!-- Skill X -->
+    <circle cx="332" cy="50" r="34" fill="#2E3642" stroke="#C4A259" stroke-width="2.6"/>
+    <text x="332" y="45" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#EFE5D1" text-anchor="middle">X</text>
+    <text x="332" y="64" font-family="sans-serif" font-size="9.5" fill="#F0D6A8" text-anchor="middle">CD 4.2s</text>
+
+    <!-- Parry / Dodge cue -->
+    <rect x="384" y="20" width="52" height="60" rx="4" fill="#1B1F24" stroke="#8A6D33"/>
+    <text x="410" y="44" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#EFE5D1" text-anchor="middle">F / Q</text>
+    <text x="410" y="62" font-family="sans-serif" font-size="9" fill="#C4A259" text-anchor="middle">PARRY</text>
+  </g>
+</svg>
